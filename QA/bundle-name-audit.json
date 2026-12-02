@@ -1,0 +1,233 @@
+{
+  "developmentRegion": "en-US",
+  "bundleIdentifier": "studio.tigrapaw.app",
+  "baseDisplayName": "Tig Rapaw",
+  "baseBundleName": "Tig Rapaw",
+  "launchScreenWordmark": "Tig Rapaw",
+  "nameUTF8": [
+    84,
+    105,
+    103,
+    32,
+    82,
+    97,
+    112,
+    97,
+    119
+  ],
+  "locales": {
+    "en-US": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw"
+    },
+    "en-GB": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw"
+    },
+    "en-CA": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw"
+    },
+    "fr-CA": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Crocodile",
+        "Gecko",
+        "Koala",
+        "OK",
+        "Panda",
+        "Pause",
+        "Pose",
+        "Tig Rapaw"
+      ]
+    },
+    "en-AU": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw"
+    },
+    "de-DE": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Gecko",
+        "Koala",
+        "OK",
+        "Otter",
+        "Panda",
+        "Pause",
+        "Pose",
+        "Tig Rapaw"
+      ]
+    },
+    "fr-FR": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Crocodile",
+        "Gecko",
+        "Koala",
+        "OK",
+        "Panda",
+        "Pause",
+        "Pose",
+        "Tig Rapaw"
+      ]
+    },
+    "it-IT": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Koala",
+        "OK",
+        "Panda",
+        "Tig Rapaw"
+      ]
+    },
+    "nl-NL": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Camera",
+        "Close-up",
+        "Koala",
+        "OK",
+        "Otter",
+        "Panda",
+        "Tig Rapaw"
+      ]
+    },
+    "ja-JP": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "OK",
+        "Tig Rapaw"
+      ]
+    },
+    "ko-KR": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Tig Rapaw"
+      ]
+    },
+    "sv-SE": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Koala",
+        "OK",
+        "Panda",
+        "Pose",
+        "Tig Rapaw"
+      ]
+    },
+    "da-DK": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Koala",
+        "OK",
+        "Panda",
+        "Scene %lld",
+        "Tig Rapaw"
+      ]
+    },
+    "nb-NO": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Koala",
+        "OK",
+        "Panda",
+        "Scene %lld",
+        "Tig Rapaw"
+      ]
+    },
+    "fi-FI": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Koala",
+        "OK",
+        "Panda",
+        "Tig Rapaw"
+      ]
+    },
+    "ar-SA": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Tig Rapaw"
+      ]
+    },
+    "zh-Hant": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "Tig Rapaw"
+      ]
+    },
+    "pt-BR": {
+      "interfaceKeys": 130,
+      "storyIDs": 40,
+      "scenePrompts": 120,
+      "displayName": "Tig Rapaw",
+      "promptsIdenticalToEnglish": 0,
+      "interfaceMatchesReviewedManually": [
+        "OK",
+        "Panda",
+        "Pose",
+        "Tig Rapaw"
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "BBF6B785-1FDA-414E-A330-D841C5CBA2EE",
+        "deviceName" : "GF isolated manual-qa 3bc87e9e5b6248f4b67fdb6842a6db86 iPhone 18 Pro",
+        "modelName" : "iPhone 18 Pro",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 0,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "TigRapaw · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796178724.518,
+  "passedTests" : 0,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796178612.129,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "TigRapawUITests",
+      "testIdentifier" : 1,
+      "testIdentifierString" : "StudioUITests/testPuppetTheatreAfterSkippingAndDenyingMicrophone()",
+      "testIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawUITests/StudioUITests/testPuppetTheatreAfterSkippingAndDenyingMicrophone",
+      "testName" : "testPuppetTheatreAfterSkippingAndDenyingMicrophone()"
+    }
+  ],
+  "title" : "Test - TigRapaw",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 1
+}

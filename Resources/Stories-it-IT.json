@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "Il seme della lanterna",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "Un coniglio trova un seme caldo sotto la lanterna del tigrotto.",
+      "Quando lo piantano, un puntino di luce rotola tra gli alberi.",
+      "La luce si ferma davanti a due lanterne vuote. Quale dovrebbero aprire?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Un ponte per sussurrare",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "La volpe sussurra dall’altra parte del ponte, ma il tigrotto sente una campana.",
+      "Si scambiano di posto. Stavolta la campana suona sotto le zampe.",
+      "Le assi rispondono con dei colpetti. Cosa stanno dicendo?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "La finestra scomparsa",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "Il gufo conta le finestre della città e nota un quadrato di luce in più sul marciapiede.",
+      "Seguono la luce fino a un muro senza casa dietro.",
+      "Un’ombra bussa dall’interno del quadrato. Chi potrebbe rispondere?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Il tuffo più silenzioso",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "La rana sfida il tigrotto ad attraversare lo stagno senza fare schizzi.",
+      "Anche una foglia fa onde, così provano a muovere solo le ombre.",
+      "In mezzo allo stagno arriva una terza ombra. Di chi è?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "La nuvola con le tasche",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "L’elefante sfiora una nuvola bassa con la proboscide e cade un bottone.",
+      "Tastando il bordo della nuvola trovano una tasca cucita.",
+      "La tasca inizia a muoversi. Come scopriranno cosa c’è dentro?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "La posta delle conchiglie",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "La lontra mostra al tigrotto una conchiglia che porta le lettere con la marea.",
+      "Arriva una lettera asciutta da qualcuno che non ha mai visto l’acqua.",
+      "Possono rispondere con un solo suono. Quale entrerà nella conchiglia?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "L’eco in ritardo",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "Il pipistrello chiama, ma l’eco tarda a rispondere.",
+      "Il secondo richiamo torna più in fretta e sembra preoccupato.",
+      "Nel silenzio si sente un piccolo colpo. Come risponderanno?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Le prove delle lucciole",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "La falena insegna alle lucciole ad accendersi tutte insieme.",
+      "Una luce segue un altro ritmo e il tigrotto la imita.",
+      "Le luci disegnano una figura nel giardino. Quale passo viene dopo?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Orme al contrario",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "Il pinguino e il tigrotto trovano orme che puntano in entrambe le direzioni.",
+      "Mentre guardano, l’ultima impronta si riempie di neve dal basso.",
+      "Lasciano una nuova impronta accanto. Cosa potrebbe uscirne?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "La pagina bianca",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "Il panda apre un libro vuoto e una foglia di carta cade a terra.",
+      "Il tigrotto la alza verso la luce. La foglia fa l’ombra di una porta.",
+      "La porta d’ombra si apre appena. Cosa va sulla pagina successiva?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "L’arco che cammina",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "Il geco traccia una riga sulla sabbia per misurare l’ombra dell’arco.",
+      "L’ombra scavalca la riga prima che il sole si muova.",
+      "Il geco può tracciare un’altra riga. Dove dovrebbe portare?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Un tetto per la goccia",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "Il topo sente una goccia battere più forte delle altre.",
+      "Le costruiscono un tetto di carta e i colpetti diventano una melodia.",
+      "Dal tetto vicino risponde un suono nuovo. Con quale melodia risponderanno?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Corna piene d’autunno",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Il cervo porta tre foglie impigliate nelle corna.",
+      "Ogni foglia cade con un rumore diverso: un battito, un ronzio e un sospiro.",
+      "Una quarta foglia scende leggera. Che suono farà?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "La gara lenta",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "La tartaruga propone una gara in cui vince chi arriva per ultimo.",
+      "Il tigrotto si ferma a guardare la luna riflessa. Si ferma anche la tartaruga.",
+      "Nessuno vuole muoversi per primo. Come possono rendere di nuovo interessante la gara?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Il ruggito in prestito",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "Il leoncino presta un ruggito al tigrotto per una piccola parata.",
+      "Il tigrotto apre la bocca e ne esce uno squittio.",
+      "La folla ascolta attenta. Cosa farà il tigrotto con quel nuovo verso?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Denti nell’acqua",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "Il coccodrillo scambia il proprio riflesso per un altro coccodrillo.",
+      "Il tigrotto lascia cadere una canna e il riflesso cambia sorriso.",
+      "La canna torna con qualcosa legato. Cosa noteranno per prima cosa?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "L’aquilone invisibile della gru",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "La gru tiene un filo d’aquilone che sembra finire nel nulla.",
+      "Il tigrotto tira il filo e una nuvola fa una capriola.",
+      "Al tiro seguente si avvicina qualcosa di molto grande. Come lo accoglieranno?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Un posto per il mare",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "La foca offre alla marea un posto accanto al tigrotto.",
+      "L’acqua lascia un anello intorno al posto e si ritira.",
+      "Dentro l’anello qualcosa inizia a disegnare un cerchio. Quale forma verrà dopo?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "La pietra morbida",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "Il riccio trova una pietra morbida come un cuscino.",
+      "Si siedono e il pavimento della grotta si inclina piano verso la luce.",
+      "La pietra scivola all’ingresso e si ferma. Cosa vuole mostrare?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Il pubblico di ghiande",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "Lo scoiattolo mette in fila le ghiande davanti al palco.",
+      "Ogni ghianda rotola via quando il tigrotto s’inchina.",
+      "Una resta e si avvicina. Che spettacolo aspetta?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "La campana sotto la neve",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "La capra sente una campana ogni volta che il tigrotto alza una zampa.",
+      "Scavano nell’impronta più profonda e trovano un anello di filo rosso.",
+      "Il filo sale su per il pendio. Chi lo seguirà, e come?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Il segnalibro in vacanza",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "Il koala trova il segnalibro mezzo fuori dal solito libro.",
+      "Il tigrotto stende tre mappe di posti che potrebbe visitare.",
+      "Il segnalibro si volta dall’altra parte. Dove starà andando?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "La sabbia che conta",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "La scimmia traccia una riga lunga e la sabbia risponde con due corte.",
+      "Più righe aggiungono, più in fretta risponde la sabbia.",
+      "Nella risposta seguente la sabbia lascia un vuoto. Cosa ci va?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Scambio di ombrelli",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Il coniglio e il tigrotto si scambiano in fretta gli ombrelli.",
+      "Sotto quello del coniglio la pioggia sale. Sotto quello del tigrotto cade in quadratini.",
+      "Mettono gli ombrelli uno accanto all’altro. Cosa succede fra i due?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "L’albero dalle due ombre",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Al tramonto, la volpe nota un albero con due ombre.",
+      "Una copia ogni ramo. L’altra saluta il tigrotto con la zampa.",
+      "Il tigrotto risponde al saluto e la prima ombra si gira. Chi parlerà per primo?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Il riflesso in ritardo",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "Il gufo vede la luna sopra il ponte, ma il fiume riflette un cielo vuoto.",
+      "Il tigrotto osserva una lineetta d’argento che risale la corrente.",
+      "La linea si ferma accanto a una pietra. Come le faranno un segnale?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Il carro della parata vuoto",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "Il panda e il tigrotto trovano vuoto l’ultimo carro della città.",
+      "Lo tirano e a ogni curva l’ombra cresce.",
+      "Adesso l’ombra è alta come una casa. Cosa dovrebbe salire sul carro?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "La mappa delle ninfee",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Il cervo lascia cadere una foglia nello stagno e le ninfee le disegnano intorno una mappa.",
+      "Il tigrotto indica il loro posto con un sassolino. La mappa si gira verso la riva.",
+      "Una ninfea tocca la riva. Dove li porterà la mappa?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "La rana sull’ultimo gradino",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "La rana salta sui gradini di nuvola, tranne l’ultimo.",
+      "Il tigrotto mette una zampa sul gradino, che si abbassa come un’altalena.",
+      "Qualcosa tiene giù l’altro lato. Cosa potrebbero dirgli?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "L’isola tascabile",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "La tartaruga trova un pezzetto di sabbia che viaggia con le onde.",
+      "Ogni volta che il tigrotto prova a salirci, il pezzetto si fa più piccolo.",
+      "La tartaruga prende fiato e tende una zampa. Come può aiutarla il tigrotto?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Una piuma al buio",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "La gru perde una piuma nella grotta e il tigrotto la cerca a tentoni.",
+      "Sentono pareti lisce, pietre ruvide e una brezza che scivola loro accanto.",
+      "La brezza si ferma all’improvviso. Dove cercheranno ora?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Il turno di notte del koala",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "Il koala fa il primo turno di guardia ma continua ad appisolarsi.",
+      "Il tigrotto mette una foglia nella luce per creare un orologio d’ombra.",
+      "La lancetta indica una sagoma nuova in giardino. Cosa vedranno quando arriveranno?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "La palla di neve più piccola",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "L’elefante fa rotolare una palla di neve che si restringe quando il tigrotto aiuta.",
+      "Al centro resta un semino duro.",
+      "Quando lo portano al sole, il seme si muove. Cosa faranno adesso?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Lo scaffale sottosopra",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Dal soffitto, il pipistrello vede tra i libri una figura che il tigrotto non vede.",
+      "Il tigrotto capovolge un libro. Si vede un altro angolo della figura.",
+      "Il libro seguente non si muove. Come potrebbero guardarlo in un altro modo?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Il barattolo di pioggia della lontra",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "La lontra apre sulla duna un barattolo di pioggia raccolta.",
+      "Una sola goccia rimane sospesa e fa un’ombra lunga.",
+      "L’ombra arriva all’arco prima che la goccia si muova. Cosa faranno del barattolo?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "La tempesta piegata",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "La falena piega un foglio dandogli la forma della tempesta.",
+      "Il tigrotto apre un angolo e su un solo tetto smette di piovere.",
+      "Possono aprire un altro angolo. Quale casa proveranno?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Le scarpe silenziose del geco",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "Il geco dimentica che cammina piano e pensa che qualcuno gli abbia rubato i passi.",
+      "Il tigrotto cammina accanto a lui facendo apposta un ritmo.",
+      "Il terreno risponde con un ritmo diverso. Possono fare un duetto?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Il ponte con il singhiozzo",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "Il coccodrillo si sistema sotto il ponte, che comincia a singhiozzare.",
+      "Il tigrotto mette due lanterne ai lati per vedere quale tavola salta.",
+      "Entrambe le luci saltano insieme. Cosa calmerà il ponte?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Una riga intorno alla piazza",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "La scimmia traccia con il gesso una riga intorno alla piazza.",
+      "Il tigrotto la supera e tutte le lanterne si spengono per un istante.",
+      "Dall’interno una manina ridisegna la riga. Dove andrà?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Il palco galleggiante della foca",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "La foca spinge un palco galleggiante nello stagno.",
+      "Quando il tigrotto si inchina, la zattera gira finché il pubblico non gli sta dietro.",
+      "Sull’altra riva una canna si inchina. Chi potrebbe essere lì?"
+    ]
+  }
+]

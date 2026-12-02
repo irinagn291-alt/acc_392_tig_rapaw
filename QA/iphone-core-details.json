@@ -1,0 +1,123 @@
+{
+  "devices" : [
+    {
+      "architecture" : "arm64",
+      "deviceId" : "520CF74C-2E39-4CB7-9414-A0E5695ECAA9",
+      "deviceName" : "GF isolated manual-qa 840c0d7e81604c2a930e2c2fabcaaf89 iPhone 18 Pro",
+      "modelName" : "iPhone 18 Pro",
+      "osBuildNumber" : "24B8117",
+      "osVersion" : "27.2",
+      "platform" : "iOS Simulator"
+    }
+  ],
+  "testNodes" : [
+    {
+      "children" : [
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "duration" : "0.0067s",
+                  "durationInSeconds" : 0.006690025329589844,
+                  "name" : "testCanonicalNameInBundleAndLaunchScreen()",
+                  "nodeIdentifier" : "StudioTests/testCanonicalNameInBundleAndLaunchScreen()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests/testCanonicalNameInBundleAndLaunchScreen",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "4s",
+                  "durationInSeconds" : 4.582518100738525,
+                  "name" : "testLanternPlayExportsSpeechAndTitle()",
+                  "nodeIdentifier" : "StudioTests/testLanternPlayExportsSpeechAndTitle()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests/testLanternPlayExportsSpeechAndTitle",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "0.24s",
+                  "durationInSeconds" : 0.24127697944641113,
+                  "name" : "testLibraryCoversAllLocalesAndArtwork()",
+                  "nodeIdentifier" : "StudioTests/testLibraryCoversAllLocalesAndArtwork()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests/testLibraryCoversAllLocalesAndArtwork",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "0.017s",
+                  "durationInSeconds" : 0.016789913177490234,
+                  "name" : "testLocaleNegotiationAndBundleParity()",
+                  "nodeIdentifier" : "StudioTests/testLocaleNegotiationAndBundleParity()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests/testLocaleNegotiationAndBundleParity",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "4s",
+                  "durationInSeconds" : 4.965283036231995,
+                  "name" : "testMinuteMovieMatchesPreviewAndHasNoAudioTrack()",
+                  "nodeIdentifier" : "StudioTests/testMinuteMovieMatchesPreviewAndHasNoAudioTrack()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests/testMinuteMovieMatchesPreviewAndHasNoAudioTrack",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "0.15s",
+                  "durationInSeconds" : 0.15496790409088135,
+                  "name" : "testSceneAudioCompositionAndJournal()",
+                  "nodeIdentifier" : "StudioTests/testSceneAudioCompositionAndJournal()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests/testSceneAudioCompositionAndJournal",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                }
+              ],
+              "name" : "StudioTests",
+              "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests/StudioTests",
+              "nodeType" : "Test Suite",
+              "result" : "Passed"
+            }
+          ],
+          "name" : "TigRapawTests",
+          "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawTests",
+          "nodeType" : "Unit test bundle",
+          "result" : "Passed"
+        },
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "duration" : "15s",
+                  "durationInSeconds" : 15.543166995048523,
+                  "name" : "testOnboardingMorphsBothWaysAndPersists()",
+                  "nodeIdentifier" : "StudioUITests/testOnboardingMorphsBothWaysAndPersists()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawUITests/StudioUITests/testOnboardingMorphsBothWaysAndPersists",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                }
+              ],
+              "name" : "StudioUITests",
+              "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawUITests/StudioUITests",
+              "nodeType" : "Test Suite",
+              "result" : "Passed"
+            }
+          ],
+          "name" : "TigRapawUITests",
+          "nodeIdentifierURL" : "test://com.apple.xcode/TigRapaw/TigRapawUITests",
+          "nodeType" : "UI test bundle",
+          "result" : "Passed"
+        }
+      ],
+      "name" : "TigRapaw",
+      "nodeType" : "Test Plan",
+      "result" : "Passed"
+    }
+  ],
+  "testPlanConfigurations" : [
+    {
+      "configurationId" : "1",
+      "configurationName" : "Test Scheme Action"
+    }
+  ]
+}

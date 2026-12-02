@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Een briefdoos",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "De otter laat het jong een schelp zien die brieven bezorgt met de getij.",
+      "Een droge brief arriveert van iemand die nooit water heeft gezien.",
+      "Ze kunnen één geluid terugsturen. Welk geluid past in de schelp?"
+    ]
+  },
+  {
+    "title": "Het Echo dat wachtte",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "De vleermuis maakt één keer een gil, maar het echo duurt lang voordat het antwoord komt.",
+      "Een tweede gil komt sneller en klinkt bezorgd.",
+      "Ze horen een klein klopje in de stilte. Hoe moeten ze daarop reageren?"
+    ]
+  },
+  {
+    "title": "Oefening met vuurvliegjes",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "De vlinder probeert vuurvliegjes aan te leren om samen te knipperen.",
+      "Een licht knippert voortdurend in een ander ritme, en het jong kopieert het.",
+      "Het knipperen creëert een patroon in de tuin. Wat is de volgende stap?"
+    ]
+  },
+  {
+    "title": "Voetafdrukken in omgekeerde richting",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "De pinguïn en het jong vinden voetafdrukken die in beide richtingen wijzen.",
+      "Terwijl ze kijken, vult de laatste afdruk zich met sneeuw van onderaf.",
+      "Ze maken een nieuwe afdruk naast elkaar. Wat kan eruit komen?"
+    ]
+  },
+  {
+    "title": "De ongeschreven pagina",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "De panda opent een blanco boek en een papierblad valt op de vloer.",
+      "Het jong houdt het tegen het licht. Het blad werpt een schaduw van een deur.",
+      "De deur schaduw opent gedeeltelijk. Wat hoort er op de volgende pagina?"
+    ]
+  }
+]

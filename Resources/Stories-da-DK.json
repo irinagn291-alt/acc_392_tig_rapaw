@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "Frøet under lygten",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "En kanin finder et varmt frø under tigerungens lygte.",
+      "Da de planter det, triller en lysplet ind mellem træerne.",
+      "Lyset standser ved to tomme lygter. Hvilken skal de åbne?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Hviskebroen",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "Ræven hvisker over broen, men tigerungen hører en klokke.",
+      "De bytter plads. Nu ringer det under fødderne.",
+      "Plankerne banker et svar. Hvad mon de siger?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Det forsvundne vindue",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "Uglen tæller byens vinduer og ser et ekstra lysfelt på fortovet.",
+      "De følger lyset til en mur uden et hus bagved.",
+      "En skygge banker inde fra firkanten. Hvem kan banke tilbage?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Det stille plask",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "Frøen udfordrer tigerungen til at krydse dammen uden plask.",
+      "Selv et blad laver bølger, så de prøver at flytte skyggerne alene.",
+      "Midt på dammen kommer en tredje skygge til. Hvis er den?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Skyen med lommer",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "Elefantens snabel strejfer en lav sky, og en knap falder ud.",
+      "De mærker langs skyens kant og finder en sammensyet lomme.",
+      "Lommen vrikker. Hvordan finder de ud af, hvad der er i den?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Muslingepost",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "Odderen viser tigerungen en skal, der bringer breve med tidevandet.",
+      "Et tørt brev kommer fra en, der aldrig har set vand.",
+      "De kan svare med én lyd. Hvilken lyd passer i skallen?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ekkoet der ventede",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "Flagermusen råber, men ekkoet er længe om at svare.",
+      "Det andet råb kommer hurtigere tilbage og lyder bekymret.",
+      "Et lille bank bryder stilheden. Hvordan svarer de?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Ildfluernes prøve",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "Natsværmeren prøver at lære ildfluerne at blinke samtidig.",
+      "Ét lys blinker i en anden takt. Tigerungen efterligner det.",
+      "Lyset tegner et mønster gennem haven. Hvad skal næste skridt være?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Fodspor begge veje",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "Pingvinen og tigerungen finder fodspor, der peger begge veje.",
+      "Det sidste aftryk fyldes med sne nedefra, mens de kigger.",
+      "De træder et nyt spor ved siden af. Hvad kan komme op?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Den uskrevne side",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "Pandaen åbner en tom bog, og et papirblad falder ud.",
+      "Tigerungen holder bladet mod lyset. Skyggen ligner en dør.",
+      "Skyggedøren står på klem. Hvad skal der på næste side?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Buen der gik",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "Gekkoen tegner en streg i sandet for at måle buens skygge.",
+      "Skyggen træder over stregen, før solen flytter sig.",
+      "Gekkoen kan tegne en ny streg. Hvor skal den føre hen?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Et tag til en regndråbe",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "Musen hører én regndråbe banke højere end de andre.",
+      "De bygger et papirtag til den, og bankene bliver til en melodi.",
+      "En ny lyd svarer fra nabotaget. Hvilken melodi svarer de med?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Efterår i geviret",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Tre blade sidder fast i hjortens gevir.",
+      "De falder med hver sin lyd: et klap, en summen og et suk.",
+      "Et fjerde blad daler. Hvordan lyder det?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Det langsomme løb",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "Skildpadden foreslår et løb, hvor den sidste vinder.",
+      "Tigerungen stopper for at se månen i vandet. Skildpadden stopper også.",
+      "Ingen vil røre sig først. Hvordan gør de løbet sjovt igen?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Det lånte brøl",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "Løveungen låner tigerungen sit brøl til en lille parade.",
+      "Tigerungen åbner munden, men der kommer kun et lille piv.",
+      "Publikum lytter nøje. Hvad skal tigerungen gøre med sin nye lyd?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Tænder i vandet",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "Krokodillen tror, at dens spejlbillede er en anden krokodille.",
+      "Tigerungen taber et rørstrå, og spejlbilledet smiler anderledes.",
+      "Strået flyder tilbage med noget bundet fast. Hvad lægger de først mærke til?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Tranens usynlige drage",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "Tranen holder en dragesnor, der tilsyneladende ender i ingenting.",
+      "Tigerungen trækker, og en sky slår en kolbøtte.",
+      "Næste træk får noget stort til at nærme sig. Hvordan tager de imod det?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "En plads til havet",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "Sælen tilbyder tidevandet en plads ved siden af tigerungen.",
+      "Vandet efterlader en ring rundt om sædet og trækker sig tilbage.",
+      "Noget inden i ringen tegner en cirkel. Hvilken form kommer bagefter?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Den bløde sten",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "Pindsvinet finder en sten så blød som en pude.",
+      "De sætter sig, og hulens gulv hælder langsomt mod lyset.",
+      "Stenen glider hen til indgangen og stopper. Hvad vil den vise dem?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Agern som publikum",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "Egernet stiller agern på række foran scenen.",
+      "Hvert agern triller væk, når tigerungen bukker.",
+      "Ét bliver og triller nærmere. Hvilken forestilling venter det på?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Klokken under sneen",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "Geden hører en klokke, hver gang tigerungen løfter poten.",
+      "De graver ved det dybeste spor og finder en løkke af rød tråd.",
+      "Tråden fører op ad bakken. Hvem skal følge den, og hvordan?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Bogmærkets ferie",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "Koalaen finder bogmærket halvt ude af den sædvanlige bog.",
+      "Tigerungen lægger kort over tre mulige rejsemål frem.",
+      "Bogmærket vender ryggen til alle tre. Hvor er det på vej hen?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Sand der tæller",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "Aben tegner en lang streg, og sandet svarer med to korte.",
+      "For hver ny streg svarer sandet hurtigere.",
+      "Det næste svar har et tomrum. Hvad passer dér?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Paraplyer på bytte",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Kaninen og tigerungen bytter hurtigt paraplyer.",
+      "Under kaninens paraply stiger regnen, og under tigerungens falder den i firkanter.",
+      "De stiller begge paraplyer ved siden af hinanden. Hvad sker der imellem dem?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Træet med to skygger",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Ræven finder et træ med to skygger i solnedgangen.",
+      "Én skygge ligner grenene. Den anden vinker til tigerungen.",
+      "Tigerungen vinker, og den første skygge vender sig om. Hvem taler først?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Månens sene spejlbillede",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "Uglen ser månen over broen, men floden viser en tom himmel.",
+      "Tigerungen ser en sølvstribe svømme mod strømmen.",
+      "Striben stopper ved en sten. Hvordan kan de give den et tegn?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Den tomme paradevogn",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "Pandaen og tigerungen finder den sidste paradevogn tom.",
+      "De trækker vognen, og dens skygge vokser i hvert sving.",
+      "Skyggen er nu høj som et hus. Hvad skal med på vognen?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Åkandernes kort",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Hjorten taber et blad i dammen, og åkanderne tegner et kort om det.",
+      "Tigerungen viser deres plads med en sten. Kortet drejer mod bredden.",
+      "Et åkandeblad støder imod bredden. Hvor fører kortet dem hen?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Frøen på sidste trin",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "Frøen hopper op ad alle skytrinene undtagen det sidste.",
+      "Tigerungen sætter en pote på trinnet, som vipper som en vippe.",
+      "Noget holder den modsatte ende nede. Hvad kan de sige til det?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Lommeøen",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "Skildpadden finder en lille sandplet, der rejser med bølgerne.",
+      "Pletten bliver mindre, hver gang tigerungen prøver at træde op på den.",
+      "Skildpadden trækker vejret dybt og rækker en pote frem. Hvordan kan tigerungen hjælpe?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "En fjer i mørket",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "Tranen mister en fjer i hulen. Tigerungen leder med poterne.",
+      "De finder glatte vægge og ru sten. En blid brise strejfer dem.",
+      "Vinden stopper pludselig. Hvor skal de lede nu?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Koalaens nattevagt",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "Koalaen holder første vagt og er hele tiden ved at falde i søvn.",
+      "Tigerungen bruger et blad og lyset til at lave et skyggeur.",
+      "Viseren peger mod en ny skikkelse i haven. Hvad ser de, når de kommer derhen?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Den mindste snebold",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "Elefanten ruller en snebold, der skrumper, når tigerungen hjælper.",
+      "Et lille hårdt frø bliver tilbage i midten.",
+      "Frøet rører på sig i solen. Hvad gør de nu?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Bogreolen på hovedet",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Flagermusen ser fra loftet et billede i reolen, som tigerungen ikke ser.",
+      "Tigerungen vender en bog på hovedet, og et nyt hjørne dukker op.",
+      "Den næste bog sidder fast. Hvordan kan de se den på en anden måde?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Odderens regnglas",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "Odderen åbner et glas med gemt regn på klitten.",
+      "En dråbe hænger i luften og kaster en lang skygge.",
+      "Skyggen når ind i buen, før dråben flytter sig. Hvad skal de gøre med glasset?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Den foldede storm",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "Natsværmeren folder papir til stormens form.",
+      "Tigerungen folder et hjørne ud, og regnen stopper på ét tag.",
+      "De kan folde endnu et hjørne ud. Hvilket hus skal de prøve?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Gekkoens stille sko",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "Gekkoen glemmer sine lydløse skridt og tror, at nogen har stjålet dem.",
+      "Tigerungen går ved siden af og tramper med vilje en rytme.",
+      "Jorden svarer med sin egen rytme. Kan de spille duet?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Broen har hikke",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "Krokodillen lægger sig under broen, lige da den får hikke.",
+      "Tigerungen sætter en lygte på hver side for at se, hvilken planke der springer.",
+      "Begge lys hopper samtidigt. Hvad kan berolige broen?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "En kridtstreg om torvet",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "Aben tegner en streg med kridt rundt om byens torv.",
+      "Tigerungen træder over den, og et øjeblik går alle lygter ud.",
+      "En lille hånd på torvet tegner stregen om. Hvor vil den føre hen?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Sælens flydende scene",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "Sælen skubber en flydende scene ud på dammen.",
+      "Da tigerungen bukker, drejer flåden, så publikum er bag ham.",
+      "På den anden bred bukker et rørstrå. Hvem mon er dér?"
+    ]
+  }
+]

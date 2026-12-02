@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "La graine de lanterne",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "Un lapin trouve une graine tiède sous la lanterne du tigreau.",
+      "Dès qu’ils la plantent, un point lumineux roule entre les arbres.",
+      "La lumière s’arrête devant deux lanternes vides. Laquelle devraient-ils ouvrir ?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Un pont pour les chuchotements",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "Le renard chuchote d’un bout du pont à l’autre, mais le tigreau entend une cloche.",
+      "Ils échangent leurs places. Cette fois, la cloche sonne sous leurs pieds.",
+      "Les planches répondent en tapotant. Que veulent-elles dire ?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "La fenêtre disparue",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "Le hibou compte les fenêtres de la ville et voit un carré de lumière en trop sur le trottoir.",
+      "En suivant la lumière, ils arrivent à un mur sans maison derrière.",
+      "Une ombre frappe depuis l’intérieur du carré. Qui pourrait lui répondre ?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Le plongeon le plus discret",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "La grenouille défie le tigreau de traverser l’étang sans éclabousser.",
+      "Même une feuille fait des vagues. Alors ils essaient de ne déplacer que leurs ombres.",
+      "Au milieu de l’étang, une troisième ombre les rejoint. À qui appartient-elle ?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Le nuage à poches",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "La trompe de l’éléphant effleure un nuage bas et un bouton tombe.",
+      "Ils tâtent le bord du nuage et trouvent une poche cousue.",
+      "La poche se met à remuer. Comment découvrir ce qu’elle contient ?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Le courrier des coquillages",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "La loutre montre au tigreau un coquillage qui apporte des lettres avec la marée.",
+      "Une lettre sèche arrive de quelqu’un qui n’a jamais vu d’eau.",
+      "Ils peuvent répondre avec un seul bruit. Quel bruit tiendra dans le coquillage ?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "L’écho qui attendait",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "La chauve-souris appelle, mais son écho met longtemps à répondre.",
+      "Le deuxième appel revient plus vite et paraît inquiet.",
+      "Un petit coup brise le silence. Comment vont-ils répondre ?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "La répétition des lucioles",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "Le papillon de nuit apprend aux lucioles à clignoter ensemble.",
+      "Une lumière garde un rythme différent. Le tigreau l’imite.",
+      "Les lumières dessinent un motif dans le jardin. Quel mouvement viendra ensuite ?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Des empreintes à l’envers",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "Le manchot et le tigreau trouvent des empreintes qui pointent dans les deux sens.",
+      "Sous leurs yeux, la dernière empreinte se remplit de neige par en dessous.",
+      "Ils marquent une nouvelle empreinte à côté. Que pourrait-il en sortir ?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "La page blanche",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "Le panda ouvre un livre vierge et une feuille de papier tombe par terre.",
+      "Le tigreau la tient devant la lampe. L’ombre ressemble à une porte.",
+      "La porte d’ombre s’entrouvre. Que mettre sur la page suivante ?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "L’arche qui marche",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "Le gecko trace un trait dans le sable pour mesurer l’ombre de l’arche.",
+      "L’ombre franchit le trait avant que le soleil bouge.",
+      "Le gecko peut tracer un deuxième trait. Où devrait-il mener ?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Un toit pour une goutte",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "La souris entend une goutte de pluie taper plus fort que les autres.",
+      "Ils lui fabriquent un toit de papier et les coups deviennent une mélodie.",
+      "Un nouveau son vient du toit voisin. Quelle mélodie lui répondre ?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Des bois pleins d’automne",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Trois feuilles sont prises dans les bois du cerf.",
+      "Chacune tombe avec un bruit différent : un claquement, un bourdonnement, puis un soupir.",
+      "Une quatrième feuille descend en planant. Quel bruit fera-t-elle ?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "La course au ralenti",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "La tortue propose une course où la dernière arrivée gagne.",
+      "Le tigreau s’arrête pour regarder le reflet de la lune. La tortue s’arrête aussi.",
+      "Aucun ne veut repartir le premier. Comment rendre la course de nouveau amusante ?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Le rugissement emprunté",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "Le lionceau prête un rugissement au tigreau pour un petit défilé.",
+      "Le tigreau ouvre la bouche. Il en sort un tout petit couinement.",
+      "La foule écoute attentivement. Que devrait faire le tigreau de son nouveau cri ?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Des dents dans l’eau",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "Le crocodile prend son reflet pour un autre crocodile.",
+      "Le tigreau laisse tomber un roseau et le reflet change de sourire.",
+      "Le roseau revient avec quelque chose qui y est attaché. Que remarquent-ils d’abord ?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Le cerf-volant invisible de la grue",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "La grue tient le fil d’un cerf-volant dont on ne voit pas le bout.",
+      "Le tigreau tire et un nuage fait une culbute.",
+      "En tirant encore, ils font venir quelque chose de très grand. Comment l’accueillir ?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Une place pour la mer",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "Le phoque invite la marée à s’asseoir à côté du tigreau.",
+      "L’eau laisse un cercle autour du siège, puis se retire.",
+      "Dans le cercle, quelque chose commence à tracer un rond. Quelle sera la prochaine forme ?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "La pierre moelleuse",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "Le hérisson trouve une pierre aussi douce qu’un coussin.",
+      "Quand ils s’assoient dessus, le sol de la grotte penche lentement vers le jour.",
+      "La pierre glisse jusqu’à l’entrée et s’arrête. Que veut-elle leur montrer ?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Les glands spectateurs",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "L’écureuil aligne des glands devant la scène.",
+      "Chaque gland roule au loin quand le tigreau le salue.",
+      "Un seul reste et se rapproche. Quel spectacle attend-il ?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "La cloche sous la neige",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "La chèvre entend une cloche à chaque fois que le tigreau lève la patte.",
+      "Ils creusent à l’empreinte la plus profonde et trouvent une boucle de fil rouge.",
+      "Le fil monte la pente. Qui le suivra, et comment ?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Les vacances du marque-page",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "Le koala trouve un marque-page à moitié sorti de son livre habituel.",
+      "Le tigreau étale les cartes de trois endroits qu’il pourrait visiter.",
+      "Le marque-page tourne le dos aux trois cartes. Où peut-il bien aller ?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Le sable qui compte",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "Le singe trace un long trait et le sable lui répond avec deux traits courts.",
+      "Plus ils tracent de traits, plus le sable répond vite.",
+      "Le sable laisse un vide dans sa prochaine réponse. Que mettre dans le vide ?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Les parapluies échangés",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Dans la précipitation, le lapin et le tigreau échangent leurs parapluies.",
+      "Sous celui du lapin, la pluie monte. Sous celui du tigreau, elle tombe en carrés.",
+      "Ils posent les parapluies côte à côte. Que se passe-t-il entre les deux ?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "L’arbre aux deux ombres",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Au coucher du soleil, le renard voit un arbre qui a deux ombres.",
+      "La première copie toutes les branches. La seconde fait signe au tigreau.",
+      "Le tigreau lui répond de la patte et la première se retourne. Qui parlera d’abord ?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Le reflet de la lune en retard",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "Le hibou voit la lune au-dessus du pont, mais la rivière reflète un ciel vide.",
+      "Le tigreau regarde un petit trait argenté nager à contre-courant.",
+      "Le trait s’arrête près d’une pierre. Comment lui faire signe ?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Un char de parade vide",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "Le panda et le tigreau trouvent vide le dernier char de la ville.",
+      "Ils le tirent et découvrent qu’à chaque virage son ombre grandit.",
+      "L’ombre est maintenant haute comme une maison. Qu’est-ce qui devrait monter sur le char ?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "La carte des nénuphars",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Le cerf laisse tomber une feuille dans l’étang. Les nénuphars forment une carte autour d’elle.",
+      "Le tigreau place un caillou pour indiquer leur position. La carte se tourne vers la rive.",
+      "Un nénuphar heurte la rive. Où la carte va-t-elle les mener ?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "La dernière marche de la grenouille",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "La grenouille saute sur toutes les marches de nuage sauf la dernière.",
+      "Le tigreau y pose la patte et la marche bascule comme une balançoire.",
+      "Quelque chose retient l’autre bout. Que pourraient-ils lui dire ?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "L’île de poche",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "La tortue trouve une petite plaque de sable qui voyage avec les vagues.",
+      "Chaque fois que le tigreau essaie d’y monter, la plaque rétrécit.",
+      "La tortue prend une grande inspiration et tend une patte. Comment le tigreau pourrait-il aider ?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Une plume dans le noir",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "La grue perd une plume dans la grotte. Le tigreau la cherche à tâtons.",
+      "Ils touchent des parois lisses et des pierres rugueuses. Une brise douce passe et repasse.",
+      "La brise s’arrête tout à coup. Où devraient-ils chercher maintenant ?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "La veille de nuit du koala",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "Le koala prend le premier tour de garde et n’arrête pas de somnoler.",
+      "Le tigreau place une feuille dans la lumière pour en faire une horloge d’ombre.",
+      "L’aiguille montre une nouvelle forme dans le jardin. Que verront-ils en arrivant ?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "La plus petite boule de neige",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "L’éléphant roule une boule de neige. Elle rétrécit quand le tigreau l’aide.",
+      "Il ne reste qu’une petite graine dure au milieu.",
+      "Quand ils la placent au soleil, la graine bouge. Que vont-ils faire ensuite ?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "La bibliothèque à l’envers",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Accrochée au plafond, la chauve-souris voit dans les livres une image que le tigreau ne voit pas.",
+      "Le tigreau retourne un livre. Un autre coin de l’image apparaît.",
+      "Le livre suivant ne bouge pas. Comment pourraient-ils le regarder autrement ?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Le bocal de pluie de la loutre",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "En haut de la dune, la loutre ouvre un bocal où elle a gardé de la pluie.",
+      "Une seule goutte reste suspendue et jette une longue ombre.",
+      "L’ombre atteint l’arche avant que la goutte bouge. Que faire du bocal ?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "La tempête pliée",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "Le papillon de nuit plie une feuille de papier en forme de tempête.",
+      "Le tigreau déplie un coin. La pluie s’arrête sur un seul toit.",
+      "Ils peuvent encore déplier un coin. Quelle maison devraient-ils choisir ?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Les pas silencieux du gecko",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "Le gecko oublie qu’il marche sans bruit et croit qu’on lui a volé ses pas.",
+      "Le tigreau marche à côté de lui et frappe volontairement un rythme.",
+      "Le sol répond avec son propre rythme. Peuvent-ils jouer en duo ?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Le hoquet du pont",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "Le crocodile s’installe sous le pont au moment où le pont se met à hoqueter.",
+      "Le tigreau met une lanterne de chaque côté pour voir quelle planche saute.",
+      "Les deux lumières sautent en même temps. Qu’est-ce qui pourrait calmer le pont ?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Un trait autour de la place",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "Le singe trace un trait à la craie tout autour de la place.",
+      "Le tigreau franchit le trait et toutes les lanternes s’éteignent un instant.",
+      "Une petite main retrace le trait depuis l’intérieur de la place. Où va-t-il aller ?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "La scène flottante du phoque",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "Le phoque pousse sa scène flottante sur l’étang.",
+      "Quand le tigreau salue, le radeau tourne et le public se retrouve derrière lui.",
+      "Sur l’autre rive, un roseau s’incline pour saluer. Qui pourrait être là ?"
+    ]
+  }
+]

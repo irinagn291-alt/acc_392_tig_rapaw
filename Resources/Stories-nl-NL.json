@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "Het lantaarnzaadje",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "Een konijn vindt een warm zaadje onder de lantaarn van de tijgerwelp.",
+      "Als ze het planten, rolt een lichtpuntje tussen de bomen door.",
+      "Het licht stopt bij twee lege lantaarns. Welke zullen ze openen?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "De fluisterbrug",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "De vos fluistert over de brug, maar de tijgerwelp hoort een bel.",
+      "Ze wisselen van plek. Ditmaal klinkt de bel onder hun voeten.",
+      "De planken tikken een antwoord. Wat zouden ze zeggen?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Het verdwenen raam",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "De uil telt de ramen in de stad en ziet een extra lichtvierkant op de stoep.",
+      "Ze volgen het licht tot bij een muur zonder huis erachter.",
+      "Een schaduw klopt van binnenuit op het vierkant. Wie klopt er terug?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "De stilste plons",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "De kikker daagt de tijgerwelp uit de vijver zonder spatten over te steken.",
+      "Zelfs een blad maakt golven, dus proberen ze alleen hun schaduwen te bewegen.",
+      "Midden op de vijver komt er een derde schaduw bij. Van wie is die?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "De wolk met zakken",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "De slurf van de olifant strijkt langs een lage wolk en er valt een knoop uit.",
+      "Samen voelen ze langs de zoom. Daar zit een dichtgenaaid zakje.",
+      "Het zakje begint te bewegen. Hoe komen ze erachter wat erin zit?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Schelpenpost",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "De otter toont de welp een schelp die met het getij brieven bezorgt.",
+      "Er komt een droge brief van iemand die nog nooit water heeft gezien.",
+      "Ze kunnen één geluid terugsturen. Welk geluid past in de schelp?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "De echo die op zich liet wachten",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "De vleermuis roept, maar de echo laat lang op zich wachten.",
+      "De tweede roep komt sneller terug en klinkt bezorgd.",
+      "In de stilte horen ze een zacht klopje. Hoe zullen ze antwoorden?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "De repetitie van de vuurvliegjes",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "De nachtvlinder leert de vuurvliegjes samen knipperen.",
+      "Eén lichtje knippert in een ander ritme. De tijgerwelp doet het na.",
+      "De lichtjes tekenen een patroon in de tuin. Wat wordt de volgende stap?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Voetsporen twee kanten op",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "De pinguïn en de welp vinden voetsporen die twee kanten op wijzen.",
+      "Terwijl ze kijken vult het laatste spoor zich van onderen met sneeuw.",
+      "Ze maken ernaast een nieuw spoor. Wat kan eruit tevoorschijn komen?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "De onbeschreven bladzijde",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "De panda opent een leeg boek. Er valt een papieren blad op de vloer.",
+      "De welp houdt het tegen het licht. Het werpt de schaduw van een deur.",
+      "De schaduwdeur gaat op een kier. Wat hoort er op de volgende bladzijde?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "De wandelende boog",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "De gekko trekt een streep in het zand om de schaduw van een boog te meten.",
+      "De schaduw stapt over de streep voordat de zon beweegt.",
+      "De gekko kan nog een streep trekken. Waar zal die heen gaan?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Een dak voor een regendruppel",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "De muis hoort één regendruppel harder tikken dan de rest.",
+      "Ze maken er een papieren dakje voor. Het getik wordt een deuntje.",
+      "Vanaf het volgende dak klinkt antwoord. Welk deuntje spelen ze terug?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Herfst in het gewei",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Er zitten drie blaadjes vast in het gewei van het hert.",
+      "Elk blad valt met een ander geluid: een klap, een zoem en een zucht.",
+      "Een vierde blad zweeft naar beneden. Hoe zal dat klinken?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "De langzame race",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "De schildpad stelt een race voor waarin de laatste wint.",
+      "De tijgerwelp stopt om de maan in het water te bekijken. De schildpad stopt ook.",
+      "Geen van beiden wil als eerste bewegen. Hoe maken ze de race weer leuk?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Het geleende gebrul",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "De leeuwenwelp leent zijn gebrul aan de tijgerwelp voor een optocht.",
+      "De tijgerwelp doet zijn bek open, maar er komt alleen een piepje uit.",
+      "Het publiek luistert aandachtig. Wat gaat de welp met zijn nieuwe geluid doen?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Tanden in het water",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "De krokodil denkt dat zijn spiegelbeeld een andere krokodil is.",
+      "De tijgerwelp laat een rietstengel vallen en de grijns van het spiegelbeeld verandert.",
+      "De rietstengel drijft terug met iets eraan vast. Wat valt hen als eerste op?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "De onzichtbare vlieger van de kraanvogel",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "De kraanvogel houdt een vliegerlijn vast die in de lucht lijkt te verdwijnen.",
+      "De tijgerwelp trekt eraan en een wolk maakt een koprol.",
+      "Bij de volgende ruk komt iets groots dichterbij. Hoe zullen ze het begroeten?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Een plekje voor de zee",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "De zeehond biedt het opkomende water een plek naast de tijgerwelp.",
+      "Het water laat een kring rond de stoel achter en trekt zich terug.",
+      "Iets in die kring tekent een cirkel. Welke vorm volgt daarna?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "De zachte steen",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "De egel vindt een steen die aanvoelt als een kussen.",
+      "Ze gaan erop zitten en de grotbodem helt langzaam naar het daglicht.",
+      "De steen glijdt naar de uitgang en stopt. Wat wil hij hun laten zien?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Eikels in het publiek",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "De eekhoorn zet een rij eikels voor het podium.",
+      "Elke eikel rolt weg wanneer de tijgerwelp ervoor buigt.",
+      "Eén blijft en rolt zelfs dichterbij. Op welke voorstelling wacht die?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "De bel onder de sneeuw",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "De geit hoort een bel telkens wanneer de tijgerwelp een poot optilt.",
+      "Ze graven bij het diepste spoor en vinden een lus van rood garen.",
+      "De draad loopt de heuvel op. Wie zal hem volgen, en hoe?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "De boekenlegger op vakantie",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "De koala vindt een boekenlegger die half uit zijn gewone boek steekt.",
+      "De tijgerwelp legt kaarten neer van drie plekken die de boekenlegger kan bezoeken.",
+      "De boekenlegger draait zich van alle drie weg. Waar gaat hij heen?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Zand dat telt",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "De aap trekt een lange streep en het zand antwoordt met twee korte.",
+      "Met elke streep die ze toevoegen, antwoordt het zand sneller.",
+      "In het volgende antwoord laat het een lege plek. Wat hoort daarin?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Paraplu’s ruilen",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Het konijn en de tijgerwelp ruilen haastig van paraplu.",
+      "Onder die van het konijn stijgt de regen op. Onder die van de welp valt hij in vierkantjes.",
+      "Ze zetten de paraplu’s naast elkaar. Wat gebeurt ertussen?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "De boom met twee schaduwen",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Bij zonsondergang ziet de vos een boom met twee schaduwen.",
+      "Eén schaduw lijkt op de takken. De andere zwaait naar de tijgerwelp.",
+      "De welp zwaait terug en de eerste schaduw draait zich om. Wie gaat er als eerste praten?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "De late weerspiegeling",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "De uil ziet de maan boven de brug, maar de rivier weerspiegelt een lege hemel.",
+      "De tijgerwelp ziet een zilveren streepje stroomopwaarts zwemmen.",
+      "Het streepje stopt naast een steen. Waarmee kunnen ze het een teken geven?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Een lege praalwagen",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "De panda en de welp vinden de laatste praalwagen leeg.",
+      "Als ze hem voorttrekken, groeit zijn schaduw bij iedere bocht.",
+      "De schaduw is nu zo hoog als een huis. Wat hoort er op de wagen?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "De kaart van waterleliebladeren",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Het hert laat een blad in de vijver vallen. Waterleliebladeren vormen er een kaart omheen.",
+      "De welp legt een steentje op hun plek. De kaart draait naar de oever.",
+      "Een blad tikt tegen de oever. Waar brengt de kaart hen heen?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "De kikker bij de laatste trede",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "De kikker springt alle wolkentreden op behalve de laatste.",
+      "De welp zet er een poot op. De trede zakt als een wip.",
+      "Iets houdt het andere uiteinde beneden. Wat zouden ze ertegen kunnen zeggen?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Het zandeilandje",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "De schildpad vindt een stukje zand dat met de golven meereist.",
+      "Telkens als de welp erop wil stappen, krimpt het eilandje.",
+      "De schildpad haalt diep adem en steekt een poot uit. Hoe kan de welp helpen?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Een veer in het donker",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "De kraanvogel verliest in de grot een veer. De welp zoekt op de tast.",
+      "Ze voelen gladde wanden en ruwe stenen. Een zacht briesje strijkt telkens langs hen heen.",
+      "De wind valt plotseling stil. Waar gaan ze nu zoeken?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "De nachtwacht van de koala",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "De koala houdt als eerste de wacht, maar dommelt steeds in.",
+      "De welp houdt een blad in het licht om een schaduwklok te maken.",
+      "De wijzer wijst naar een nieuwe vorm in de tuin. Wat zien ze als ze daar aankomen?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "De kleinste sneeuwbal",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "De olifant rolt een sneeuwbal die krimpt telkens als de welp helpt.",
+      "Middenin blijft een klein hard zaadje over.",
+      "Als ze het in de zon leggen, beweegt het zaadje. Wat doen ze nu?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "De boekenkast op zijn kop",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "De vleermuis ziet vanaf het plafond een afbeelding in de boekenkast die de welp niet ziet.",
+      "De welp draait een boek om. Er verschijnt een tweede hoek van de afbeelding.",
+      "Het volgende boek zit vast. Hoe kunnen ze er op een andere manier naar kijken?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "De regenpot van de otter",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "De otter opent boven de duin een pot met bewaarde regen.",
+      "Eén druppel blijft in de lucht hangen en werpt een lange schaduw.",
+      "De schaduw bereikt de boog voordat de druppel beweegt. Wat doen ze met de pot?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "De opgevouwen storm",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "De nachtvlinder vouwt een vel papier in de vorm van de storm.",
+      "Als de welp een hoek openvouwt, stopt de regen op één dak.",
+      "Ze kunnen nog een hoek openvouwen. Welk huis proberen ze?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "De stille schoenen van de gekko",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "De gekko vergeet hoe stil hij loopt en denkt dat iemand zijn voetstappen heeft gestolen.",
+      "De welp loopt naast hem en stampt expres in een ritme.",
+      "De grond antwoordt met een eigen ritme. Kunnen ze samen spelen?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "De brug heeft de hik",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "De krokodil gaat onder de brug liggen, net als de brug de hik krijgt.",
+      "De welp zet aan beide kanten een lantaarn neer om te zien welke plank springt.",
+      "Beide lichtjes springen tegelijk. Waarvan wordt de brug weer rustig?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Een lijn om het plein",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "De aap trekt met krijt een lijn om het stadsplein.",
+      "Wanneer de welp eroverheen stapt, gaan alle lantaarns even uit.",
+      "Een klein handje op het plein trekt de lijn opnieuw. Waar komt de lijn nu uit?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Het drijvende podium van de zeehond",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "De zeehond duwt een drijvend podium de vijver op.",
+      "Als de welp buigt, draait het vlot tot het publiek achter hem zit.",
+      "Aan de overkant buigt één rietstengel. Wie zou daar zijn?"
+    ]
+  }
+]

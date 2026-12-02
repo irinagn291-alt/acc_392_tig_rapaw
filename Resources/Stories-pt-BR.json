@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "A semente da lanterna",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "O coelho acha uma semente morna sob a lanterna do tigrinho.",
+      "Quando a plantam, uma luzinha rola por entre as árvores.",
+      "A luz para diante de duas lanternas vazias. Qual delas abrir?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Uma ponte para o sussurro",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "A raposa sussurra do outro lado da ponte, e o tigrinho ouve um sino.",
+      "Eles trocam de lugar. Agora o sino soa sob seus pés.",
+      "As tábuas batucam uma resposta. O que será que dizem?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "A janela que sumiu",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "A coruja conta as janelas e vê um quadrado a mais de luz na calçada.",
+      "Eles seguem a luz até uma parede sem casa atrás.",
+      "Uma sombra bate dentro do quadrado. Quem pode bater de volta?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "O mergulho mais silencioso",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "O sapo desafia o tigrinho a atravessar o lago sem respingar.",
+      "Até uma folha faz ondas. Eles tentam mover só as sombras.",
+      "No meio do lago aparece uma terceira sombra. De quem é?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A nuvem com bolsos",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "A tromba do elefante toca uma nuvem baixa, e cai um botão.",
+      "Juntos apalpam a borda da nuvem e acham um bolso costurado.",
+      "O bolso se mexe. Como descobrir o que há dentro?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Correio de concha",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "A lontra mostra ao tigrinho uma concha que entrega cartas com a maré.",
+      "Chega uma carta seca de alguém que nunca viu água.",
+      "Eles podem mandar um som. Qual cabe na concha?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "O eco que esperou",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "O morcego chama, mas seu eco demora a responder.",
+      "O segundo chamado volta mais depressa, com um tom preocupado.",
+      "Eles ouvem uma batidinha no silêncio. Como responder?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Ensaio dos vaga-lumes",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "A mariposa ensina os vaga-lumes a piscar juntos.",
+      "Uma luz pisca em outro ritmo, e o tigrinho a imita.",
+      "As piscadas desenham um caminho no jardim. Qual será o próximo passo?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Pegadas ao contrário",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "O pinguim e o tigrinho veem pegadas que apontam para os dois lados.",
+      "A última se enche de neve de baixo para cima.",
+      "Eles fazem uma pegada ao lado. O que pode sair dela?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "A página em branco",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "O panda abre um livro vazio, e cai uma folha de papel.",
+      "Contra a luz, a folha projeta a sombra de uma porta.",
+      "A porta de sombra abre uma fresta. O que vai na próxima página?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "O arco que anda",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "A lagartixa risca a areia para medir a sombra do arco.",
+      "A sombra cruza o risco antes que o sol se mova.",
+      "A lagartixa pode fazer outro risco. Para onde ele deve levar?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Um teto para a gota",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "O camundongo ouve uma gota bater mais forte que as outras.",
+      "Eles fazem um teto de papel para ela, e a batida vira melodia.",
+      "Outro teto responde. Que melodia eles vão tocar?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Chifres cheios de outono",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "O cervo carrega três folhas presas na galhada.",
+      "Cada uma cai com um som: palma, zumbido e suspiro.",
+      "Uma quarta folha desce. Qual será seu som?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "A corrida devagar",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "A tartaruga propõe uma corrida em que vence quem chegar por último.",
+      "O tigrinho para para ver a lua na água. A tartaruga também.",
+      "Ninguém quer partir primeiro. Como dar graça à corrida de novo?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "O rugido emprestado",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "O leãozinho empresta ao tigrinho um rugido para o desfile.",
+      "Quando o tigrinho abre a boca, sai um guincho baixinho.",
+      "A plateia presta atenção. O que ele vai fazer com o novo som?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Dentes na água",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "O crocodilo confunde o reflexo com outro crocodilo.",
+      "O tigrinho solta um junco, e o sorriso do reflexo muda.",
+      "O junco volta com algo amarrado. O que eles notam primeiro?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "A pipa invisível da garça",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "A garça segura uma linha de pipa que parece não ter ponta.",
+      "O tigrinho puxa e uma nuvem dá uma cambalhota.",
+      "Com outro puxão, algo grande vem chegando. Como vão recebê-lo?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Um assento para o mar",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "A foca oferece à maré um lugar ao lado do tigrinho.",
+      "A água deixa um anel em volta do assento e recua.",
+      "Algo lá dentro começa a traçar um círculo. Qual será a próxima forma?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "A pedra macia",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "O ouriço acha uma pedra macia como almofada.",
+      "Eles se sentam, e o chão da caverna inclina para a luz.",
+      "A pedra desliza até a entrada e para. O que quer mostrar?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Plateia de bolotas",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "O esquilo enfileira bolotas diante do palco.",
+      "Cada bolota rola para longe quando o tigrinho se curva.",
+      "Uma fica e rola para mais perto. Que espetáculo ela espera?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "O sino sob a neve",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "A cabra ouve um sino cada vez que o tigrinho ergue a pata.",
+      "Cavam na pegada mais funda e acham um laço vermelho.",
+      "O fio segue ladeira acima. Quem vai segui-lo, e como?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "As férias do marcador",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "O coala encontra um marcador quase saindo de seu livro de sempre.",
+      "O tigrinho abre mapas de três lugares que ele pode visitar.",
+      "O marcador vira as costas aos três. Para onde será que vai?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "A areia que conta",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "O macaco desenha um risco longo e a areia responde com dois curtos.",
+      "A cada risco novo, a areia responde mais depressa.",
+      "Na resposta seguinte, deixa um espaço. O que vai ali?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Troca de guarda-chuvas",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "O coelho e o tigrinho trocam de guarda-chuvas às pressas.",
+      "Sob um, a chuva sobe. Sob o outro, cai em quadradinhos.",
+      "Eles encostam os guarda-chuvas. O que acontece entre os dois?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "A árvore de duas sombras",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Ao pôr do sol, a raposa repara que uma árvore tem duas sombras.",
+      "Uma copia os galhos. A outra acena para o tigrinho.",
+      "Ele acena de volta e a primeira se vira. Quem vai falar primeiro?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "O reflexo atrasado da lua",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "A coruja vê a lua sobre a ponte, mas no rio o céu está vazio.",
+      "O tigrinho vê um risco prateado nadar contra a corrente.",
+      "O risco para junto de uma pedra. Como mandar um sinal?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "O carro alegórico vazio",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "O panda e o tigrinho acham vazio o último carro do desfile.",
+      "Eles o puxam e veem a sombra crescer a cada curva.",
+      "A sombra já tem a altura de uma casa. O que vai subir no carro?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "O mapa dos nenúfares",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "O cervo solta uma folha, e os nenúfares formam um mapa ao redor.",
+      "O tigrinho marca o lugar com uma pedrinha. O mapa vira para a margem.",
+      "Um nenúfar toca a beira. Para onde o mapa os leva?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "O sapo no último degrau",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "O sapo sobe pulando todos os degraus de nuvem, menos o último.",
+      "O tigrinho põe a pata, e o degrau balança como gangorra.",
+      "Algo segura o outro lado. O que poderiam dizer a ele?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "A ilha de bolso",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "A tartaruga vê um pouquinho de areia viajar com as ondas.",
+      "Sempre que o tigrinho tenta pisar, o montinho encolhe.",
+      "A tartaruga respira fundo e estende a pata. Como o tigrinho pode ajudar?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Uma pena no escuro",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "A garça perde uma pena na caverna, e o tigrinho procura às apalpadelas.",
+      "Eles encontram paredes lisas e pedras ásperas, enquanto passa uma brisa leve.",
+      "A brisa para de repente. Onde procurar agora?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "A vigília do coala",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "O coala pega o primeiro turno da noite e fica cochilando.",
+      "O tigrinho põe uma folha na luz para fazer um relógio de sombra.",
+      "O ponteiro indica uma forma no jardim. O que verão ao chegar lá?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "A menor bola de neve",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "O elefante rola uma bola de neve que encolhe quando o tigrinho ajuda.",
+      "No centro sobra uma sementinha dura.",
+      "Ao ser levada para o sol, a semente se mexe. O que eles farão?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "A estante de cabeça para baixo",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Do teto, o morcego vê na estante uma figura que o tigrinho não vê.",
+      "O tigrinho vira um livro de cabeça para baixo. Surge outro canto da figura.",
+      "O próximo livro não sai do lugar. De que outro jeito podem olhar?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "O pote de chuva da lontra",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "A lontra abre um pote de chuva guardada sobre a duna.",
+      "Uma gota fica suspensa no ar e projeta uma sombra longa.",
+      "A sombra entra no arco antes de a gota cair. O que fazer com o pote?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "A tempestade dobrada",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "A mariposa dobra um papel na forma da tempestade.",
+      "O tigrinho desdobra uma ponta e a chuva para num telhado.",
+      "Podem abrir mais uma ponta. Que casa vão escolher?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Os sapatos silenciosos da lagartixa",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "A lagartixa esquece como pisa de leve e acha que roubaram seus passos.",
+      "O tigrinho anda ao lado dela batendo um ritmo.",
+      "O chão devolve um ritmo próprio. Dá para fazer um dueto?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "A ponte com soluço",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "O crocodilo se ajeita sob a ponte quando ela começa a soluçar.",
+      "O tigrinho põe uma lanterna de cada lado para ver qual tábua pula.",
+      "As duas luzes pulam juntas. O que vai acalmar a ponte?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Um risco na praça",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "O macaco contorna a praça com giz.",
+      "O tigrinho cruza o risco, e todas as lanternas se apagam por um instante.",
+      "Uma mãozinha redesenha o risco por dentro. Para onde vai o traço?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "O palco flutuante da foca",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "A foca empurra um palco flutuante para o lago.",
+      "Quando o tigrinho se curva, a balsa gira e deixa a plateia atrás.",
+      "Na outra margem um junco se curva. Quem pode estar lá?"
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "title": "De lampzaad",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "Een konijn vindt een warm zaad onder de lamp van het jong.",
+      "Wanneer ze het planten, verschijnt er een vlaag licht tussen de bomen.",
+      "Het licht stopt bij twee lege lampen. Welke moeten ze openen?"
+    ]
+  },
+  {
+    "title": "Een brug voor een gefluister",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "De vos fluistert over de brug, maar het jong hoort een bel.",
+      "Ze wisselen van plaats, en deze keer klinkt de bel onder hun voeten.",
+      "De planken beginnen te tikken als antwoord. Waarover zouden ze kunnen praten?"
+    ]
+  },
+  {
+    "title": "Het ontbrekende raam",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "De uil telt de ramen van de stad en vindt een extra stukje licht op het trottoir.",
+      "Ze volgen het naar een muur zonder huis erachter.",
+      "Een schaduw klopt van binnenuit. Wie zou antwoorden?"
+    ]
+  },
+  {
+    "title": "Het stilste plons",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "De kikvorschallengeert het jong om een vijver over te steken zonder plons.",
+      "Zelfs een blad maakt golven, dus ze proberen alleen hun schaduwen te bewegen.",
+      "In het midden van de vijver sluit een derde schaduw zich bij hen aan. Waarvan is het?"
+    ]
+  },
+  {
+    "title": "De wolk met zakken",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "De slurf van de olifant raakt een lage wolk en een knop valt eruit.",
+      "Samen voelen ze langs de rand van de wolk en vinden ze een zak die gesloten is.",
+      "De zak begint te wiebelen. Hoe zullen ze erachter komen wat erin zit?"
+    ]
+  }
+]

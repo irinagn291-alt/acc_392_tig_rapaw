@@ -1,0 +1,52 @@
+[
+  {
+    "title": "De boogvormige structuur",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "De gecko tekent een lijn in het zand om de schaduw van de boog te meten.",
+      "De schaduw kruist de lijn voordat de zon beweegt.",
+      "De gecko kan nog een lijn tekenen. Waar moet deze naartoe leiden?"
+    ]
+  },
+  {
+    "title": "Een dak voor een druppel",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "De muis hoort een druppel die harder klinkt dan de rest.",
+      "Ze bouwen een papierdak, en het klinken verandert in een melodie.",
+      "Een nieuwe klank komt terug van het volgende dak. Welke melodie zullen ze spelen?"
+    ]
+  },
+  {
+    "title": "Hoorns vol met herfst",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Het hert draagt drie bladeren vast in zijn hoorns.",
+      "Elk blad valt met een ander geluid: een klap, een zoem en een zucht.",
+      "Een vierde blad valt. Welk geluid zal het maken?"
+    ]
+  },
+  {
+    "title": "De langzame race",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "De snapper stelt een race voor waarbij de laatste aankomende wint.",
+      "De jong stopt om de reflectie van de maan te bekijken. De snapper stopt ook.",
+      "Geen van beiden zal als eerste bewegen. Wat kan de race weer interessant maken?"
+    ]
+  },
+  {
+    "title": "De geleende roep",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "De leeuwenjong leent een roep aan de tijgerjong voor een klein optocht.",
+      "Wanneer de tijgerjong zijn mond opent, komt er een klein piepje uit.",
+      "Het publiek luistert aandachtig. Wat moet het jong doen met zijn nieuwe geluid?"
+    ]
+  }
+]

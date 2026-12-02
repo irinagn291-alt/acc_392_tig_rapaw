@@ -1,0 +1,1 @@
+Initial release. Create a shadow puppet play, record optional dialogue, export an MP4, and view the techniques you used in your journal.

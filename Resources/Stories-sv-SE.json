@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "Lyktans frö",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "En kanin hittar ett varmt frö under tigerungens lykta.",
+      "När de planterar det rullar en ljusprick in mellan träden.",
+      "Ljuset stannar vid två tomma lyktor. Vilken ska de öppna?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Viskbron",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "Räven viskar över bron, men tigerungen hör en klocka.",
+      "De byter plats. Nu ringer det under deras fötter.",
+      "Brädorna knackar tillbaka. Vad säger de?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Det försvunna fönstret",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "Ugglan räknar stadens fönster och hittar en extra ljusruta på trottoaren.",
+      "De följer ljuset till en vägg utan något hus bakom.",
+      "En skugga knackar inifrån rutan. Vem kan knacka tillbaka?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Det tystaste plasket",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "Grodan utmanar tigerungen att korsa dammen utan att stänka.",
+      "Till och med ett löv gör vågor, så de provar att bara flytta sina skuggor.",
+      "Mitt i dammen dyker en tredje skugga upp. Vems är den?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Molnet med fickor",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "Elefantens snabel snuddar vid ett lågt moln och en knapp faller ur.",
+      "De känner längs molnets kant och hittar en igensydd ficka.",
+      "Fickan börjar röra på sig. Hur får de reda på vad som finns därinne?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Snäckpost",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "Uttern visar tigerungen en snäcka som levererar brev med tidvattnet.",
+      "Det kommer ett torrt brev från någon som aldrig sett vatten.",
+      "De kan svara med ett ljud. Vilket ljud får plats i snäckan?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ekot som dröjde",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "Fladdermusen ropar, men ekot dröjer länge.",
+      "Andra ropet kommer snabbare tillbaka och låter oroligt.",
+      "Ett litet knack hörs i tystnaden. Hur ska de svara?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Eldflugornas repetition",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "Nattfjärilen försöker lära eldflugorna att blinka tillsammans.",
+      "Ett ljus blinkar i en annan takt. Tigerungen härmar det.",
+      "Ljusen bildar ett mönster genom trädgården. Vilket steg kommer härnäst?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Fotspår åt båda håll",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "Pingvinen och tigerungen hittar fotspår som pekar åt båda håll.",
+      "Medan de tittar fylls det sista spåret med snö underifrån.",
+      "De trampar ett nytt spår bredvid. Vad kan komma upp där?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Den oskrivna sidan",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "Pandan öppnar en tom bok och ett papperslöv faller på golvet.",
+      "Tigerungen håller det mot ljuset. Lövet kastar skuggan av en dörr.",
+      "Skuggdörren öppnas på glänt. Vad ska finnas på nästa sida?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Bågen som gick",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "Geckoödlan drar ett streck i sanden för att mäta bågens skugga.",
+      "Skuggan kliver över strecket innan solen rör sig.",
+      "Geckoödlan kan dra ett streck till. Vart ska det leda?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Tak åt en regndroppe",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "Musen hör en regndroppe som knackar högre än alla andra.",
+      "De bygger ett papperstak åt den. Knackandet blir en melodi.",
+      "Ett nytt ljud svarar från nästa tak. Vilken melodi spelar de tillbaka?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Höst i hornen",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "En hjort har tre löv som fastnat i hornen.",
+      "De faller med var sitt ljud: en klapp, ett surr och en suck.",
+      "Ett fjärde löv singlar ner. Hur låter det?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Den långsamma tävlingen",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "Sköldpaddan föreslår en tävling där den som kommer sist vinner.",
+      "Tigerungen stannar för att titta på månen i vattnet. Sköldpaddan stannar också.",
+      "Ingen vill gå först. Hur blir tävlingen rolig igen?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Det lånade rytandet",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "Lejonungen lånar ut sitt rytande till tigerungen inför en parad.",
+      "Tigerungen öppnar munnen och får bara fram ett litet pip.",
+      "Publiken lyssnar noga. Vad ska tigerungen göra med sitt nya ljud?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Tänder i vattnet",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "Krokodilen tror att spegelbilden är en annan krokodil.",
+      "Tigerungen tappar ett vasstrå. Spegelbilden ändrar sitt flin.",
+      "Strået flyter tillbaka med något fastbundet. Vad märker de först?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Tranans osynliga drake",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "Tranan håller i ett draksnöre som verkar ta slut i tomma luften.",
+      "Tigerungen drar och ett moln slår en kullerbytta.",
+      "Nästa ryck drar något stort mot dem. Hur ska de hälsa på det?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "En plats för havet",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "Sälen erbjuder tidvattnet en plats bredvid tigerungen.",
+      "Vattnet lämnar en ring runt platsen och drar sig tillbaka.",
+      "Något i ringen börjar rita en cirkel. Vilken form kommer sedan?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Den mjuka stenen",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "Igelkotten hittar en sten som känns som en kudde.",
+      "De sätter sig, och grottans golv lutar långsamt mot dagsljuset.",
+      "Stenen glider till öppningen och stannar. Vad vill den visa dem?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Ekollonpubliken",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "Ekorren ställer ekollon på rad framför scenen.",
+      "Varje ekollon rullar iväg när tigerungen bugar.",
+      "Ett stannar och rullar närmare. Vilken föreställning väntar det på?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Klockan under snön",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "Geten hör en klocka varje gång tigerungen lyfter en tass.",
+      "De gräver vid det djupaste spåret och hittar en ögla av röd tråd.",
+      "Tråden leder uppför backen. Vem ska följa den, och hur?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Bokmärket har semester",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "Koalan ser att bokmärket sticker halvvägs ut ur sin vanliga bok.",
+      "Tigerungen lägger fram kartor över tre platser som det kan besöka.",
+      "Bokmärket vänder ryggen åt alla tre. Vart är det på väg?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Sanden som räknar",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "Apan drar ett långt streck. Sanden svarar med två korta.",
+      "För varje nytt streck svarar sanden snabbare.",
+      "I nästa svar lämnar sanden en lucka. Vad passar där?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Byta paraplyer",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Kaninen och tigerungen byter paraplyer i all hast.",
+      "Under kaninens paraply stiger regnet. Under tigerungens faller det i rutor.",
+      "De ställer paraplyerna bredvid varandra. Vad händer emellan?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Trädet med två skuggor",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Räven ser att ett träd har två skuggor i solnedgången.",
+      "En skugga härmar grenarna. Den andra vinkar åt tigerungen.",
+      "Tigerungen vinkar tillbaka och den första skuggan vänder sig om. Vem talar först?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Den sena månspegeln",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "Ugglan ser månen över bron, men floden visar en tom himmel.",
+      "Tigerungen ser ett silverstreck simma uppströms.",
+      "Strecket stannar vid en sten. Med vad kan de göra en signal?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Den tomma paradvagnen",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "Pandan och tigerungen hittar stadens sista paradvagn tom.",
+      "De drar den och skuggan växer vid varje sväng.",
+      "Skuggan är nu lika hög som ett hus. Vad ska åka med?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Näckroskartan",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Hjorten tappar ett löv i dammen. Näckrosbladen bildar en karta runt det.",
+      "Tigerungen märker deras plats med en sten. Kartan vänder sig mot stranden.",
+      "Ett näckrosblad stöter i stranden. Vart leder kartan?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Grodan vid översta trappsteget",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "Grodan hoppar uppför alla molntrappsteg utom det sista.",
+      "Tigerungen sätter en tass på det och trappsteget vippar som en gungbräda.",
+      "Något håller nere andra änden. Vad kan de säga till det?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Fickön",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "Sköldpaddan hittar en liten sandfläck som följer vågorna.",
+      "Varje gång tigerungen försöker kliva på krymper den.",
+      "Sköldpaddan andas in och sträcker ut en tass. Hur kan tigerungen hjälpa?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "En fjäder i mörkret",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "Tranan tappar en fjäder i grottan. Tigerungen letar med tassarna.",
+      "De hittar släta väggar och sträva stenar. En mjuk vind drar förbi.",
+      "Vinden upphör plötsligt. Var ska de leta nu?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Koalans nattvakt",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "Koalan tar första nattpasset och nickar till hela tiden.",
+      "Tigerungen håller ett löv i ljuset och gör en skuggklocka.",
+      "Visaren pekar mot en ny form i trädgården. Vad får de se där?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Den minsta snöbollen",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "Elefanten rullar en snöboll som krymper när tigerungen hjälper till.",
+      "Ett litet hårt frö blir kvar i mitten.",
+      "I solen rör sig fröet. Vad gör de nu?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Bokhyllan upp och ner",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Från taket ser fladdermusen en bild i bokhyllan som tigerungen inte ser.",
+      "Tigerungen vänder en bok upp och ner. Ett nytt hörn av bilden syns.",
+      "Nästa bok sitter fast. Hur kan de se på den på ett annat sätt?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Utterns regnburk",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "Uttern öppnar en burk med sparat regn högst upp på sanddynen.",
+      "En droppe hänger kvar i luften och kastar en lång skugga.",
+      "Skuggan når in i bågen innan droppen rör sig. Vad ska de göra med burken?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Den vikta stormen",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "Nattfjärilen viker ett papper till formen av en storm.",
+      "Tigerungen viker upp ett hörn. På ett enda tak upphör regnet.",
+      "De kan vika upp ett hörn till. Vilket hus ska de prova?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Geckoödlans tysta skor",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "Geckoödlan glömmer hur tyst den går och tror att någon stulit dess steg.",
+      "Tigerungen går bredvid och stampar med flit i takt.",
+      "Marken svarar med en egen rytm. Kan de spela en duett?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Bron har hicka",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "Krokodilen lägger sig under bron just när den börjar hicka.",
+      "Tigerungen ställer en lykta på varje sida för att se vilken bräda som hoppar.",
+      "Båda lamporna hoppar samtidigt. Hur kan de lugna bron?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Ett streck runt torget",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "Apan drar ett kritstreck runt stadstorget.",
+      "Tigerungen kliver över det och alla lyktor slocknar en stund.",
+      "Inifrån torget ritar en liten hand om strecket. Vart ska det gå?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Sälens flytande scen",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "Sälen skjuter ut en flytande scen i dammen.",
+      "När tigerungen bugar vrider sig flotten tills publiken är bakom den.",
+      "På andra stranden bugar ett vasstrå. Vem kan vara där?"
+    ]
+  }
+]

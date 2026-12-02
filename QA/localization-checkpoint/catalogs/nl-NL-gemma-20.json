@@ -1,0 +1,52 @@
+[
+  {
+    "title": "De bel onder het sneeuw",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "Het lam hoort de bel elke keer dat het lam zijn poot omhoog haalt.",
+      "Ze graven waar de sporen het diepst zijn en vinden een stuk rood draad.",
+      "De draad loopt omhoog. Wie moet het volgen, en hoe?"
+    ]
+  },
+  {
+    "title": "De leesbrief op vakantie",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "De koala vindt een leesbrief halverwege uit zijn gebruikelijke boek.",
+      "Het lam legt kaarten van drie plaatsen uit die het graag zou willen bezoeken.",
+      "De leesbrief draait weg van alle drie. Waar kan het heen?"
+    ]
+  },
+  {
+    "title": "Zand dat belangrijk is",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "De aap tekent een lange lijn, en het zand antwoordt met twee korte lijnen.",
+      "Voor elke lijn die ze toevoegen, antwoordt het zand sneller.",
+      "Het zand laat een ruimte achter in zijn volgende antwoord. Wat komt er in de ruimte?"
+    ]
+  },
+  {
+    "title": "Het ruilen van paraplu's",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "De haas en het lam ruilen paraplu's snel.",
+      "Regen valt onder de paraplu van de haas en in nette vierkantjes onder die van het lam.",
+      "Ze zetten beide paraplu's naast elkaar. Wat gebeurt er tussen hen?"
+    ]
+  },
+  {
+    "title": "De boom met twee schaduwen",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "De vos merkt dat er een boom twee schaduwen heeft bij zonsondergang.",
+      "Eén schaduw kopieert elke tak. De andere wagt het lam aan.",
+      "Het lam wagt terug, en de eerste schaduw draait. Wie spreekt als eerste?"
+    ]
+  }
+]

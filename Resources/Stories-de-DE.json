@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "Der Laternensamen",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "Ein Kaninchen findet unter der Laterne des Tigerjungen einen warmen Samen.",
+      "Kaum haben sie ihn gepflanzt, rollt ein Lichtpunkt zwischen die Bäume.",
+      "Das Licht hält vor zwei leeren Laternen an. Welche sollen sie öffnen?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Die Flüsterbrücke",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "Der Fuchs flüstert über die Brücke. Das Tigerjunge hört aber eine Glocke.",
+      "Sie tauschen die Plätze. Diesmal klingelt es unter ihren Füßen.",
+      "Die Bretter klopfen eine Antwort. Was wollen sie wohl sagen?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Das verschwundene Fenster",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "Die Eule zählt die Fenster der Stadt und entdeckt auf dem Gehweg ein zusätzliches Lichtquadrat.",
+      "Sie folgen dem Licht zu einer Mauer, hinter der kein Haus steht.",
+      "Aus dem Quadrat klopft ein Schatten. Wer könnte zurückklopfen?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Der leiseste Sprung",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "Der Frosch fordert das Tigerjunge auf, ohne Spritzer über den Teich zu kommen.",
+      "Sogar ein Blatt macht Wellen. Also bewegen sie nur ihre Schatten.",
+      "Mitten auf dem Teich kommt ein dritter Schatten dazu. Wem gehört er?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Die Wolke mit Taschen",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "Der Rüssel des Elefanten streift eine tiefe Wolke. Ein Knopf fällt heraus.",
+      "Gemeinsam ertasten sie am Wolkensaum eine zugenähte Tasche.",
+      "Die Tasche wackelt. Wie finden sie heraus, was darin steckt?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Muschelpost",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "Der Otter zeigt dem Tigerjungen eine Muschel, die mit der Flut Briefe bringt.",
+      "Ein trockener Brief kommt von jemandem, der noch nie Wasser gesehen hat.",
+      "Sie können einen Laut zurückschicken. Welcher passt in die Muschel?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Das verspätete Echo",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "Die Fledermaus ruft. Das Echo lässt lange auf sich warten.",
+      "Der zweite Ruf kommt schneller zurück und klingt besorgt.",
+      "In der Stille klopft es ganz leise. Wie sollen sie antworten?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Probe der Glühwürmchen",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "Der Nachtfalter versucht, den Glühwürmchen gemeinsames Blinken beizubringen.",
+      "Ein Licht blinkt in einem anderen Takt. Das Tigerjunge macht es nach.",
+      "Das Blinken zeichnet ein Muster durch den Garten. Was soll der nächste Schritt sein?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Fußspuren in zwei Richtungen",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "Der Pinguin und das Tigerjunge finden Fußspuren, die in beide Richtungen weisen.",
+      "Vor ihren Augen füllt sich der letzte Abdruck von unten mit Schnee.",
+      "Sie treten einen neuen Abdruck daneben. Was könnte daraus hervorkommen?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Die unbeschriebene Seite",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "Der Panda öffnet ein leeres Buch. Ein Papierblatt fällt zu Boden.",
+      "Das Tigerjunge hält es ins Licht. Das Blatt wirft den Schatten einer Tür.",
+      "Die Schattentür öffnet sich einen Spalt. Was gehört auf die nächste Seite?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Der wandernde Bogen",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "Der Gecko zieht im Sand eine Linie, um den Schatten des Bogens zu messen.",
+      "Der Schatten tritt über die Linie, bevor die Sonne sich bewegt.",
+      "Der Gecko kann eine zweite Linie ziehen. Wohin soll sie führen?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Ein Dach für einen Regentropfen",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "Die Maus hört einen Tropfen lauter klopfen als alle anderen.",
+      "Sie bauen ihm ein Papierdach. Aus dem Klopfen wird eine Melodie.",
+      "Vom nächsten Dach antwortet ein neuer Ton. Was spielen sie zurück?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Herbst im Geweih",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Drei Blätter hängen im Geweih des Hirsches.",
+      "Jedes fällt mit einem anderen Laut: ein Klatschen, ein Summen und ein Seufzer.",
+      "Ein viertes Blatt schwebt herab. Wie wird es klingen?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Das langsame Rennen",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "Die Schildkröte schlägt ein Rennen vor, bei dem gewinnt, wer zuletzt ankommt.",
+      "Das Tigerjunge hält an, um den Mond im Wasser zu bewundern. Die Schildkröte hält auch an.",
+      "Keines will zuerst weiter. Was könnte das Rennen wieder spannend machen?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Das geliehene Brüllen",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "Das Löwenjunge leiht dem Tigerjungen für einen kleinen Umzug sein Brüllen.",
+      "Das Tigerjunge öffnet den Mund. Heraus kommt nur ein winziges Quieken.",
+      "Alle hören aufmerksam zu. Was soll das Tigerjunge mit seinem neuen Laut tun?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Zähne im Wasser",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "Das Krokodil hält sein Spiegelbild für ein anderes Krokodil.",
+      "Das Tigerjunge lässt einen Schilfhalm fallen. Das Spiegelbild grinst plötzlich anders.",
+      "Der Halm treibt zurück. Etwas ist daran festgebunden. Was bemerken sie zuerst?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Der unsichtbare Drachen",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "Der Kranich hält eine Drachenschnur fest, die scheinbar im Nichts endet.",
+      "Das Tigerjunge zieht daran und eine Wolke schlägt einen Purzelbaum.",
+      "Beim nächsten Zug kommt etwas ziemlich Großes näher. Wie werden sie es begrüßen?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Ein Platz für das Meer",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "Die Robbe bietet der Flut neben dem Tigerjungen einen Sitzplatz an.",
+      "Das Wasser hinterlässt einen Ring um den Sitz und zieht sich zurück.",
+      "Im Ring beginnt etwas einen Kreis zu zeichnen. Welche Form kommt als Nächstes?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Der weiche Stein",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "Der Igel findet einen Stein, der sich wie ein Kissen anfühlt.",
+      "Als sie sich daraufsetzen, neigt sich der Höhlenboden langsam zum Tageslicht.",
+      "Der Stein gleitet zum Eingang und bleibt liegen. Was will er ihnen zeigen?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Das Eichelpublikum",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "Das Eichhörnchen stellt eine Reihe Eicheln vor die Bühne.",
+      "Jede Eichel rollt weg, sobald das Tigerjunge sich vor ihr verbeugt.",
+      "Eine bleibt und rollt sogar näher. Auf welche Vorstellung wartet sie?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Die Glocke unter dem Schnee",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "Die Ziege hört eine Glocke, wenn das Tigerjunge eine Pfote hebt.",
+      "Sie graben bei der tiefsten Spur und finden eine Schlaufe aus rotem Faden.",
+      "Der Faden führt bergauf. Wer soll ihm folgen und wie?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Das Lesezeichen macht Ferien",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "Der Koala findet ein Lesezeichen, das halb aus seinem üblichen Buch schaut.",
+      "Das Tigerjunge breitet Karten von drei Orten aus, die das Lesezeichen besuchen könnte.",
+      "Das Lesezeichen wendet sich von allen dreien ab. Wohin könnte es unterwegs sein?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Der Sand, der zählt",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "Der Affe zieht einen langen Strich. Der Sand antwortet mit zwei kurzen.",
+      "Mit jedem neuen Strich antwortet der Sand schneller.",
+      "In seiner nächsten Antwort lässt der Sand eine Lücke. Was passt hinein?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Schirmtausch",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Das Kaninchen und das Tigerjunge tauschen in aller Eile die Regenschirme.",
+      "Unter dem Kaninchenschirm steigt der Regen nach oben. Unter dem Tigerschirm fällt er in Quadraten.",
+      "Sie stellen beide Schirme nebeneinander. Was geschieht dazwischen?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Der Baum mit zwei Schatten",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Der Fuchs bemerkt beim Sonnenuntergang einen Baum mit zwei Schatten.",
+      "Ein Schatten ahmt jeden Ast nach. Der andere winkt dem Tigerjungen.",
+      "Das Tigerjunge winkt zurück. Der erste Schatten dreht sich um. Wer spricht zuerst?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Das verspätete Mondbild",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "Die Eule sieht den Mond über der Brücke, aber der Fluss zeigt einen leeren Himmel.",
+      "Das Tigerjunge beobachtet einen silbernen Streifen, der flussaufwärts schwimmt.",
+      "Neben einem Stein hält der Streifen an. Womit können sie ihm ein Zeichen geben?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Der leere Festwagen",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "Der Panda und das Tigerjunge finden den letzten Festwagen der Stadt leer vor.",
+      "Als sie ihn ziehen, wächst sein Schatten bei jeder Kurve.",
+      "Der Schatten ist jetzt so hoch wie ein Haus. Was soll auf dem Wagen mitfahren?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Die Seerosenkarte",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Der Hirsch lässt ein Blatt in den Teich fallen. Die Seerosen bilden darum eine Karte.",
+      "Das Tigerjunge markiert ihren Standort mit einem Steinchen. Die Karte dreht sich zum Ufer.",
+      "Ein Seerosenblatt stößt ans Ufer. Wohin führt sie die Karte?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Der Frosch auf der obersten Stufe",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "Ein Frosch hüpft alle Wolkenstufen hinauf, nur die letzte nicht.",
+      "Das Tigerjunge setzt eine Pfote darauf und die Stufe kippt wie eine Wippe.",
+      "Etwas hält das andere Ende unten. Was könnten sie dazu sagen?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Die Tascheninsel",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "Die Schildkröte entdeckt ein Stück Sand, das mit den Wellen reist.",
+      "Jedes Mal, wenn das Tigerjunge draufsteigen will, wird die Insel kleiner.",
+      "Die Schildkröte holt Luft und streckt eine Pfote aus. Wie kann das Tigerjunge helfen?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Eine Feder im Dunkeln",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "Der Kranich verliert in der Höhle eine Feder. Das Tigerjunge sucht tastend danach.",
+      "Sie finden glatte Wände und raue Steine. Ein sanfter Wind streicht immer wieder vorbei.",
+      "Plötzlich verstummt der Wind. Wo sollen sie jetzt suchen?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Die Nachtwache des Koalas",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "Der Koala übernimmt die erste Nachtwache und nickt immer wieder ein.",
+      "Das Tigerjunge hält ein Blatt ins Licht und baut daraus eine Schattenuhr.",
+      "Ihr Zeiger weist auf eine neue Form im Garten. Was werden sie dort sehen?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Der kleinste Schneeball",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "Der Elefant rollt einen Schneeball, der kleiner wird, sobald das Tigerjunge mithilft.",
+      "In seiner Mitte bleibt ein winziger harter Samen zurück.",
+      "In der Sonne bewegt sich der Samen. Was tun sie als Nächstes?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Das Regal steht Kopf",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Von der Decke aus sieht die Fledermaus im Bücherregal ein Bild, das das Tigerjunge nicht sieht.",
+      "Das Tigerjunge stellt ein Buch auf den Kopf. Eine weitere Ecke des Bildes erscheint.",
+      "Das nächste Buch sitzt fest. Wie könnten sie es anders betrachten?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Das Regenglas des Otters",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "Oben auf der Düne öffnet der Otter ein Glas mit gesammeltem Regen.",
+      "Ein einzelner Tropfen bleibt in der Luft hängen und wirft einen langen Schatten.",
+      "Der Schatten reicht in den Bogen, bevor der Tropfen sich bewegt. Was machen sie mit dem Glas?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Der gefaltete Sturm",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "Der Nachtfalter faltet ein Stück Papier in die Form des Sturms.",
+      "Das Tigerjunge entfaltet eine Ecke. Auf einem einzigen Dach hört der Regen auf.",
+      "Sie können noch eine Ecke entfalten. Welches Haus sollen sie versuchen?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Die leisen Schuhe des Geckos",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "Der Gecko vergisst, wie leise er läuft, und glaubt, jemand habe seine Schritte gestohlen.",
+      "Das Tigerjunge geht neben ihm und tritt absichtlich im Takt auf.",
+      "Der Boden antwortet mit einem eigenen Rhythmus. Können sie im Duett spielen?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Die Brücke hat Schluckauf",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "Das Krokodil macht es sich unter der Brücke bequem, gerade als sie Schluckauf bekommt.",
+      "Das Tigerjunge stellt auf jede Seite eine Laterne, damit sie das hüpfende Brett erkennen.",
+      "Beide Lichter hüpfen gleichzeitig. Was beruhigt die Brücke?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Eine Linie um den Platz",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "Der Affe zeichnet mit Kreide eine Linie um den Stadtplatz.",
+      "Das Tigerjunge tritt darüber und alle Laternen gehen kurz aus.",
+      "Vom Platz her zeichnet eine kleine Hand die Linie neu. Wohin wird sie führen?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Die schwimmende Bühne der Robbe",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "Die Robbe schiebt eine schwimmende Bühne auf den Teich.",
+      "Als das Tigerjunge sich verbeugt, dreht sich das Floß, bis das Publikum hinter ihm ist.",
+      "Am anderen Ufer verbeugt sich ein Schilfhalm. Wer könnte dort sein?"
+    ]
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "The Lantern Seed",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "A rabbit finds a warm seed under the tiger cub's lantern.",
+      "When they plant it, a spot of light rolls away between the trees.",
+      "The light stops at two empty lanterns. Which one should they open?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "A Bridge for a Whisper",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "The fox whispers across the bridge, but the cub hears a bell.",
+      "They swap places, and this time the bell sounds underfoot.",
+      "The planks start tapping a reply. What might they be saying?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The Missing Window",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "The owl counts the town windows and finds an extra square of light on the sidewalk.",
+      "They follow it to a wall with no house behind it.",
+      "A shadow knocks from inside the square. Who could knock back?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "The Quietest Splash",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "The frog challenges the cub to cross a pond without a splash.",
+      "Even a leaf makes waves, so they try moving only their shadows.",
+      "In the middle of the pond a third shadow joins them. Whose is it?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "The Cloud with Pockets",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "The elephant's trunk brushes a low cloud and a button drops out.",
+      "Together they feel along the cloud's hem and find a pocket sewn shut.",
+      "The pocket starts to wiggle. How will they find out what's inside?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Shell Post",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "The otter shows the cub a shell that delivers letters with the tide.",
+      "A dry letter arrives from someone who has never seen water.",
+      "They can send back one sound. Which sound will fit in the shell?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "The Echo That Waited",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "The bat calls once, but its echo takes a long time to answer.",
+      "A second call comes back sooner and sounds worried.",
+      "They hear a tiny knock inside the quiet. How should they answer it?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Firefly Rehearsal",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "The moth tries to teach fireflies to blink together.",
+      "One light keeps blinking to a different beat, and the cub copies it.",
+      "The blinking makes a pattern across the garden. What should the next step be?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Footprints in Reverse",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "The penguin and the cub find footprints that point both ways.",
+      "While they watch, the last print fills with snow from below.",
+      "They stamp a new print beside it. What might come out?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Unwritten Page",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "The panda opens a blank book and a paper leaf drops onto the floor.",
+      "The cub holds it against the light. The leaf casts the shadow of a door.",
+      "The door shadow opens partway. What belongs on the next page?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "The Walking Arch",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "The gecko draws a line in the sand to measure the arch's shadow.",
+      "The shadow steps across the line before the sun moves.",
+      "The gecko can draw another line. Where should it lead?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "A Roof for a Raindrop",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "The mouse hears one raindrop tapping louder than the rest.",
+      "They build it a paper roof, and the tapping changes to a tune.",
+      "A new sound answers from the next roof. What tune will they play back?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Antlers Full of Autumn",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "The deer carries three leaves caught in its antlers.",
+      "Each one falls with a different sound: a clap, a hum and a sigh.",
+      "A fourth leaf floats down. What will it sound like?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Slow Race",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "The turtle proposes a race that the last arrival wins.",
+      "The cub stops to watch the moon's reflection. The turtle stops too.",
+      "Neither will move first. What could make the race interesting again?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Borrowed Roar",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "The lion cub lends the tiger cub a roar for a little parade.",
+      "When the tiger cub opens its mouth, out comes a tiny squeak.",
+      "The crowd is listening closely. What should the cub do with its new sound?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Teeth in the Water",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "The crocodile mistakes its reflection for a second crocodile.",
+      "The cub drops a reed and the reflection changes its grin.",
+      "The reed floats back with something tied to it. What's the first thing they notice?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "The Crane's Invisible Kite",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "The crane grips a kite string that seems to end in nothing.",
+      "The cub tugs it and a cloud turns a somersault.",
+      "The next tug draws something rather large toward them. How will they greet it?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "A Seat for the Sea",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "The seal offers the tide a seat beside the cub.",
+      "Water leaves a ring around the seat and then retreats.",
+      "Something inside the ring begins to trace a circle. What shape might be next?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Soft Stone",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "The hedgehog finds a stone that feels like a cushion.",
+      "They sit on it and the cave floor slowly tilts toward daylight.",
+      "The stone slides to the doorway and stops. What does it want them to see?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "The Acorn Audience",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "The squirrel sets a row of acorns in front of the stage.",
+      "Each acorn rolls away whenever the cub bows to it.",
+      "One stays and rolls closer. What kind of show is it waiting for?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "The Bell under Snow",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "The goat hears a bell each time the cub lifts a paw.",
+      "They dig where the prints are deepest and find a loop of red thread.",
+      "The thread heads uphill. Who should follow it, and how?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "The Bookmark's Holiday",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "The koala finds a bookmark halfway out of its usual book.",
+      "The cub lays out maps of three places it might want to visit.",
+      "The bookmark turns away from all three. Where could it be headed?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Sand That Counts",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "The monkey draws a long line, and the sand answers with two short ones.",
+      "For every line they add, the sand answers faster.",
+      "The sand leaves a space in its next reply. What goes in the gap?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Trading Umbrellas",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "The rabbit and the cub swap umbrellas in a hurry.",
+      "Rain rises under the rabbit's umbrella and falls in neat squares under the cub's.",
+      "They set both umbrellas next to each other. What happens between them?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "The Tree with Two Shadows",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "The fox notices that one tree has two shadows at sunset.",
+      "One shadow copies every branch. The other waves at the cub.",
+      "The cub waves back, and the first shadow turns. Who will speak first?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "The Moon's Reflection Is Late",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "The owl sees the moon above the bridge, but the river shows an empty sky.",
+      "The cub watches a small silver streak swim upstream.",
+      "The streak pauses beside a stone. What could they use to signal it?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "An Empty Parade Float",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "The panda and the cub find the town's last float empty.",
+      "They pull it along and discover that it grows a shadow with every turn.",
+      "The shadow is now as tall as a house. What should ride on the float?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "The Lily Pad Map",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "The deer drops a leaf onto the pond and the lily pads make a map around it.",
+      "The cub marks their spot with a pebble. The map turns toward the bank.",
+      "A lily pad bumps the shore. Where will the map take them?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "The Frog at the Top Step",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "A frog hops up every cloud step except the last.",
+      "The cub puts a paw on it and the step dips like a seesaw.",
+      "Something is holding down the other end. What could they say to it?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "The Pocket Island",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "The turtle finds a small patch of sand that travels with the waves.",
+      "Each time the cub tries to step on it, the patch grows smaller.",
+      "The turtle takes a breath and holds out a paw. How might the cub help?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "A Feather in the Dark",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "The crane loses a feather in the cave and the cub searches by touch.",
+      "They find smooth walls and rough stones, but a soft breeze keeps slipping past.",
+      "The breeze suddenly stops. Where should they look now?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "The Koala's Night Watch",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "The koala takes the first night watch and keeps nodding off.",
+      "The cub moves a leaf into the light to make a shadow clock.",
+      "Its hand points to a new shape in the garden. What will they see when they get there?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "The Smallest Snowball",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "The elephant rolls a snowball that shrinks every time the cub helps.",
+      "A tiny hard seed is left in the middle.",
+      "When they move it into the sun, the seed shifts. What will they do next?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "The Shelf Upside Down",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "The bat reads a bookshelf from the ceiling and sees a picture the cub cannot see.",
+      "The cub tries turning a single book upside down. A second corner of the picture appears.",
+      "The next book won't budge. How else could they look at it?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "The Otter's Rain Jar",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "The otter opens a jar of saved rain above the dune.",
+      "A single drop hangs in the air and casts a long shadow.",
+      "The shadow reaches into the arch before the drop moves. What should they do with the jar?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "The Folded Storm",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "The moth folds a sheet of paper into the shape of the storm.",
+      "The cub unfolds one corner and the rain pauses on a single roof.",
+      "They can unfold one more corner. Which house should they try?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "The Gecko's Quiet Shoes",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "The gecko forgets how quiet its feet are and thinks something has stolen its steps.",
+      "The cub walks beside it, deliberately making a rhythm.",
+      "The ground returns a rhythm of its own. Can they make a duet?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "The Bridge Has Hiccups",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "The crocodile settles under the bridge just as it starts to hiccup.",
+      "The cub puts a lantern on each side so they can spot which plank jumps.",
+      "Both lights jump together. What will calm the bridge?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "A Line around the Square",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "The monkey draws a chalk line around the town square.",
+      "The cub steps across it and every lantern briefly goes dark.",
+      "From inside the square, a small hand redraws the line. Where will it go?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "The Seal's Floating Stage",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "The seal pushes a floating stage out into the pond.",
+      "As the cub bows, the raft turns until the audience is behind it.",
+      "On the other bank one reed bends in a bow. Who might be there?"
+    ]
+  }
+]

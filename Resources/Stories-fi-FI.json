@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "title": "Lyhdyn siemen",
+    "set": 0,
+    "partner": 1,
+    "scenes": [
+      "Kani löytää lämpimän siemenen tiikerinpennun lyhdyn alta.",
+      "Kun ne istuttavat sen, valopiste vierii puiden väliin.",
+      "Valo pysähtyy kahden tyhjän lyhdyn eteen. Kumman ne avaavat?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Kuiskausten silta",
+    "set": 1,
+    "partner": 2,
+    "scenes": [
+      "Kettu kuiskaa sillan yli, mutta pentu kuulee kellon.",
+      "Ne vaihtavat paikkaa. Nyt kello soi niiden jalkojen alla.",
+      "Lankut koputtavat vastauksen. Mitähän ne sanovat?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Kadonnut ikkuna",
+    "set": 2,
+    "partner": 3,
+    "scenes": [
+      "Pöllö laskee kaupungin ikkunat ja huomaa jalkakäytävällä ylimääräisen valoruudun.",
+      "Ne seuraavat valoa seinälle, jonka takana ei ole taloa.",
+      "Varjo koputtaa ruudun sisältä. Kuka voisi vastata koputtamalla?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Hiljaisin loiskahdus",
+    "set": 3,
+    "partner": 8,
+    "scenes": [
+      "Sammakko haastaa pennun ylittämään lammen roiskuttamatta.",
+      "Yksikin lehti tekee aaltoja, joten ne liikuttavat vain varjojaan.",
+      "Keskellä lampea seuraan tulee kolmas varjo. Kenen se on?"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Taskullinen pilvi",
+    "set": 4,
+    "partner": 6,
+    "scenes": [
+      "Norsun kärsä hipaisee matalaa pilveä, ja nappi putoaa.",
+      "Ne tunnustelevat pilven reunaa ja löytävät umpeen ommellun taskun.",
+      "Tasku alkaa liikkua. Miten selviää, mitä siellä on?"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Simpukkaposti",
+    "set": 5,
+    "partner": 19,
+    "scenes": [
+      "Saukko näyttää pennulle simpukan, joka kuljettaa kirjeitä vuoroveden mukana.",
+      "Kuiva kirje saapuu joltakulta, joka ei ole koskaan nähnyt vettä.",
+      "Ne voivat lähettää takaisin yhden äänen. Mikä ääni mahtuu simpukkaan?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Kaiku joka viipyi",
+    "set": 6,
+    "partner": 17,
+    "scenes": [
+      "Lepakko huutaa, mutta kaiun vastaus viipyy.",
+      "Toinen huuto palaa nopeammin ja kuulostaa huolestuneelta.",
+      "Hiljaisuudessa kuuluu pieni koputus. Miten siihen vastataan?"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Tulikärpästen harjoitus",
+    "set": 7,
+    "partner": 21,
+    "scenes": [
+      "Yöperhonen opettaa tulikärpäsiä vilkkumaan yhdessä.",
+      "Yksi valo vilkkuu eri tahdissa, ja pentu matkii sitä.",
+      "Vilkut muodostavat kuvion puutarhaan. Mikä liike keksitään seuraavaksi?"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Jälkiä molempiin suuntiin",
+    "set": 8,
+    "partner": 12,
+    "scenes": [
+      "Pingviini ja pentu löytävät kumpaankin suuntaan osoittavia jälkiä.",
+      "Viimeinen jälki täyttyy lumella alhaalta päin niiden katsellessa.",
+      "Ne painavat uuden jäljen viereen. Mitä sieltä voisi nousta?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Kirjoittamaton sivu",
+    "set": 9,
+    "partner": 4,
+    "scenes": [
+      "Panda avaa tyhjän kirjan, ja paperilehti putoaa lattialle.",
+      "Pentu nostaa lehden valoon. Se heittää oven muotoisen varjon.",
+      "Varjo-ovi avautuu raolleen. Mitä seuraavalle sivulle kuuluu?"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Kävelevä kaari",
+    "set": 10,
+    "partner": 20,
+    "scenes": [
+      "Gekko piirtää hiekkaan viivan mitatakseen kaaren varjon.",
+      "Varjo astuu viivan yli ennen kuin aurinko liikkuu.",
+      "Gekko voi piirtää toisen viivan. Minne sen pitäisi johtaa?"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Katto sadepisaralle",
+    "set": 11,
+    "partner": 16,
+    "scenes": [
+      "Hiiri kuulee yhden pisaran koputtavan muita kovemmin.",
+      "Ne tekevät sille paperikaton, ja koputuksesta tulee sävelmä.",
+      "Naapurikatolta kuuluu uusi ääni. Minkä sävelmän ne soittavat sille?"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Syksy sarvissa",
+    "set": 0,
+    "partner": 5,
+    "scenes": [
+      "Peuralta on jäänyt kolme lehteä kiinni sarviin.",
+      "Lehdet putoavat eri äänin: taputus, hyräily ja huokaus.",
+      "Neljäs lehti leijailee alas. Miltä se kuulostaa?"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Hidas kisa",
+    "set": 1,
+    "partner": 11,
+    "scenes": [
+      "Kilpikonna ehdottaa kisaa, jossa viimeisenä tullut voittaa.",
+      "Pentu pysähtyy katsomaan kuun heijastusta. Kilpikonnakin pysähtyy.",
+      "Kumpikaan ei halua liikkua ensin. Miten kisasta saisi taas hauskan?"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Lainattu karjaisu",
+    "set": 2,
+    "partner": 23,
+    "scenes": [
+      "Leijonanpentu lainaa tiikerinpennulle karjaisunsa pientä paraatia varten.",
+      "Tiikerinpentu avaa suunsa, mutta kuuluu vain pikkuinen piipahdus.",
+      "Yleisö kuuntelee tarkasti. Mitä pentu tekee uudella äänellään?"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Hampaat vedessä",
+    "set": 3,
+    "partner": 7,
+    "scenes": [
+      "Krokotiili luulee peilikuvaansa toiseksi krokotiiliksi.",
+      "Pentu pudottaa kaislan, ja peilikuva muuttaa virnistystään.",
+      "Kaisla kelluu takaisin, ja siihen on sidottu jotakin. Mitä ne huomaavat ensin?"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Kurjen näkymätön leija",
+    "set": 4,
+    "partner": 13,
+    "scenes": [
+      "Kurki pitelee narua, joka näyttää päättyvän tyhjään ilmaan.",
+      "Pentu vetää narusta, ja pilvi tekee kuperkeikan.",
+      "Seuraava nykäisy tuo lähemmäs jotakin isoa. Miten ne tervehtivät sitä?"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Paikka merelle",
+    "set": 5,
+    "partner": 22,
+    "scenes": [
+      "Hylje tarjoaa nousuvedelle istumapaikan pennun vierestä.",
+      "Vesi jättää renkaan istuimen ympärille ja vetäytyy.",
+      "Renkaan sisällä jokin alkaa piirtää ympyrää. Mikä kuvio tulee seuraavaksi?"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Pehmeä kivi",
+    "set": 6,
+    "partner": 9,
+    "scenes": [
+      "Siili löytää tyynyn tuntuisen kiven.",
+      "Kun ne istuvat, luolan lattia kallistuu hiljalleen kohti päivänvaloa.",
+      "Kivi liukuu suuaukolle ja pysähtyy. Mitä se haluaa näyttää?"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Tammenterhoyleisö",
+    "set": 7,
+    "partner": 10,
+    "scenes": [
+      "Orava asettaa tammenterhoja riviin näyttämön eteen.",
+      "Jokainen terho vierii pois, kun pentu kumartaa sille.",
+      "Yksi jää ja vierii lähemmäs. Millaista esitystä se odottaa?"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Kello lumen alla",
+    "set": 8,
+    "partner": 18,
+    "scenes": [
+      "Vuohi kuulee kellon aina, kun pentu nostaa tassuaan.",
+      "Ne kaivavat syvimmän jäljen kohdalta punaisen langan silmukan.",
+      "Lanka nousee mäkeä. Kuka seuraa sitä ja miten?"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Kirjanmerkin loma",
+    "set": 9,
+    "partner": 14,
+    "scenes": [
+      "Koala löytää kirjanmerkin puoliksi ulkona tutusta kirjasta.",
+      "Pentu levittää kartat kolmesta paikasta, joissa kirjanmerkki voisi käydä.",
+      "Kirjanmerkki kääntyy kaikista poispäin. Minne se on matkalla?"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Laskeva hiekka",
+    "set": 10,
+    "partner": 15,
+    "scenes": [
+      "Apina piirtää pitkän viivan. Hiekka vastaa kahdella lyhyellä.",
+      "Jokaisen uuden viivan jälkeen hiekka vastaa nopeammin.",
+      "Seuraavassa vastauksessa on aukko. Mitä siihen kuuluu?"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Sateenvarjot vaihtoon",
+    "set": 11,
+    "partner": 1,
+    "scenes": [
+      "Kani ja pentu vaihtavat kiireesti sateenvarjoja.",
+      "Kanin varjon alla sade nousee. Pennun varjon alla se putoaa ruutuina.",
+      "Ne asettavat varjot vierekkäin. Mitä niiden välissä tapahtuu?"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Puu jolla on kaksi varjoa",
+    "set": 0,
+    "partner": 2,
+    "scenes": [
+      "Kettu huomaa auringonlaskussa puun, jolla on kaksi varjoa.",
+      "Yksi matkii oksia. Toinen vilkuttaa pennulle.",
+      "Pentu vilkuttaa takaisin, ja ensimmäinen varjo kääntyy. Kuka puhuu ensin?"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Kuun myöhästynyt heijastus",
+    "set": 1,
+    "partner": 3,
+    "scenes": [
+      "Pöllö näkee kuun sillan yllä, mutta joessa näkyy tyhjä taivas.",
+      "Pentu katsoo, kuinka hopeinen juova ui vastavirtaan.",
+      "Juova pysähtyy kiven viereen. Millä sille voisi antaa merkin?"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Tyhjä paraativaunu",
+    "set": 2,
+    "partner": 4,
+    "scenes": [
+      "Panda ja pentu löytävät kaupungin viimeisen paraativaunun tyhjänä.",
+      "Ne vetävät vaunua, ja sen varjo kasvaa jokaisessa mutkassa.",
+      "Varjo on jo talon korkuinen. Mitä vaunuun pitäisi ottaa kyytiin?"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Lumpeiden kartta",
+    "set": 3,
+    "partner": 5,
+    "scenes": [
+      "Peura pudottaa lehden lampeen. Lumpeet muodostavat kartan sen ympärille.",
+      "Pentu merkitsee niiden paikan pikkukivellä. Kartta kääntyy rantaa kohti.",
+      "Lumpeenlehti osuu rantaan. Minne kartta ne vie?"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Sammakko ylimmällä askelmalla",
+    "set": 4,
+    "partner": 8,
+    "scenes": [
+      "Sammakko loikkii pilviportaita ylös viimeistä askelmaa lukuun ottamatta.",
+      "Pentu laskee tassunsa askelmalle, ja se kallistuu kuin keinulauta.",
+      "Jokin painaa toista päätä alas. Mitä sille voisi sanoa?"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Taskusaari",
+    "set": 5,
+    "partner": 11,
+    "scenes": [
+      "Kilpikonna löytää aaltojen mukana liikkuvan pienen hiekkalaikun.",
+      "Laikku pienenee aina, kun pentu yrittää astua sille.",
+      "Kilpikonna vetää henkeä ja ojentaa käpälänsä. Miten pentu voi auttaa?"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Sulka pimeässä",
+    "set": 6,
+    "partner": 13,
+    "scenes": [
+      "Kurki pudottaa luolaan sulan, jota pentu etsii tunnustelemalla.",
+      "Ne löytävät sileät seinät ja rosoiset kivet. Kevyt tuuli hipoo niitä.",
+      "Tuuli lakkaa yhtäkkiä. Mistä ne etsivät nyt?"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Koalan yövuoro",
+    "set": 7,
+    "partner": 14,
+    "scenes": [
+      "Koala ottaa ensimmäisen vartion ja nuokkuu vähän väliä.",
+      "Pentu siirtää lehden valoon ja tekee siitä varjokellon.",
+      "Viisari osoittaa uutta muotoa puutarhassa. Mitä ne näkevät perillä?"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Pienin lumipallo",
+    "set": 8,
+    "partner": 6,
+    "scenes": [
+      "Norsu pyörittää lumipalloa, joka pienenee aina pennun auttaessa.",
+      "Keskelle jää pieni kova siemen.",
+      "Auringossa siemen liikahtaa. Mitä seuraavaksi?"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Kirjahylly ylösalaisin",
+    "set": 9,
+    "partner": 17,
+    "scenes": [
+      "Lepakko näkee katosta kirjahyllyssä kuvan, jota pentu ei näe.",
+      "Pentu kääntää yhden kirjan nurinpäin. Kuvasta näkyy uusi kulma.",
+      "Seuraava kirja ei liikahda. Millä toisella tavalla sitä voisi katsoa?"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Saukon sadepurkki",
+    "set": 10,
+    "partner": 19,
+    "scenes": [
+      "Saukko avaa dyynin päällä purkin, johon se on kerännyt sadetta.",
+      "Yksi pisara jää ilmaan ja heittää pitkän varjon.",
+      "Varjo ulottuu kaareen ennen kuin pisara liikkuu. Mitä purkille tehdään?"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Taiteltu myrsky",
+    "set": 11,
+    "partner": 21,
+    "scenes": [
+      "Yöperhonen taittelee paperista myrskyn muotoisen.",
+      "Pentu avaa yhden kulman, ja sade taukoaa yhdellä katolla.",
+      "Vielä voi avata toisen kulman. Minkä talon ne valitsevat?"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Gekon hiljaiset kengät",
+    "set": 0,
+    "partner": 20,
+    "scenes": [
+      "Gekko unohtaa askeleidensa olevan äänettömät ja luulee jonkun varastaneen ne.",
+      "Pentu kävelee sen vierellä ja tömistää tahallaan rytmiä.",
+      "Maa vastaa omalla rytmillään. Voisivatko ne soittaa yhdessä?"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Sillalla on hikka",
+    "set": 1,
+    "partner": 7,
+    "scenes": [
+      "Krokotiili asettuu sillan alle juuri, kun silta alkaa hikotella.",
+      "Pentu laittaa lyhdyn kummallekin puolelle nähdäkseen, mikä lankku hyppää.",
+      "Molemmat valot hypähtävät yhtä aikaa. Mikä rauhoittaisi sillan?"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Viiva torin ympäri",
+    "set": 2,
+    "partner": 15,
+    "scenes": [
+      "Apina piirtää liidulla viivan torin ympäri.",
+      "Pentu astuu viivan yli, ja kaikki lyhdyt sammuvat hetkeksi.",
+      "Torilta pieni käsi piirtää viivan uudestaan. Minne viiva johtaa?"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Hylkeen kelluva näyttämö",
+    "set": 3,
+    "partner": 22,
+    "scenes": [
+      "Hylje työntää kelluvan näyttämön lammelle.",
+      "Kun pentu kumartaa, lautta kääntyy, ja yleisö jää sen taakse.",
+      "Vastarannalla kaisla kumartaa takaisin. Kuka siellä saattaa olla?"
+    ]
+  }
+]
