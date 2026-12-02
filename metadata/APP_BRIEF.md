@@ -1,4 +1,4 @@
-<!-- gf-brief source=8f9083419f5f07c0f9c10bf0ecf80db54bfee773d028852da4cb371a9129fae6 written=2026-12-02T23:50:01+03:00 -->
+<!-- gf-brief source=565337a3b2dcc8249ebad82c30b3af36815c7c055d35f28b0be2f10f26a19a5c written=2026-12-02T23:57:01+03:00 -->
 # Tig Rapaw
 
 ## What it is
