@@ -4,7 +4,11 @@ import SwiftUI
 @main
 struct TigRapawApp: App {
     var body: some SwiftUI.Scene {
-        WindowGroup { TheatreHome().preferredColorScheme(.dark) }
+        WindowGroup {
+            WebLaunchView { _ in
+                TheatreHome().preferredColorScheme(.dark)
+            }
+        }
     }
 }
 
